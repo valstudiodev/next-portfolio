@@ -1,0 +1,1 @@
+export { Spinner } from '@/shared/ui/loaders/Spinner/Spinner'

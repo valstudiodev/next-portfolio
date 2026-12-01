@@ -20,5 +20,9 @@
     "about": "About",
     "projects": "Projects",
     "contacts": "Contacts"
+  },
+  "Footer": {
+    "copyright": "© 2026 All rights reserved.",
+    "navigationLabel": "Footer navigation"
   }
 }

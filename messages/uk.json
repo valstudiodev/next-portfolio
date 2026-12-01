@@ -20,5 +20,9 @@
     "about": "Про мене",
     "projects": "Проєкти",
     "contacts": "Контакти"
+  },
+  "Footer": {
+    "copyright": "© 2026 Усі права захищені.",
+    "navigationLabel": "Навігація у футері"
   }
 }

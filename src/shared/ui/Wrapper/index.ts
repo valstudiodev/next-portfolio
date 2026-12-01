@@ -1,0 +1,1 @@
+export { default as Wrapper } from '@/shared/ui/Wrapper/Wrapper'

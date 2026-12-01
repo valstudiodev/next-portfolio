@@ -1,6 +1,5 @@
 .contactsPage {
   display: flex;
-  min-height: 100vh;
   flex-direction: column;
   align-items: center;
   justify-content: center;
@@ -14,7 +13,6 @@
   }
 
   &__description {
-    max-width: 40rem;
     color: #52525b;
     font-size: 1.125rem;
   }

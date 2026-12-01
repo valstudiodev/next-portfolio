@@ -1,11 +1,22 @@
 @use "sass:math";
 @use '../../shared/styles/settings/settings' as *;
+@use '../../shared/styles/settings/reset' as *;
+
+:root {
+  --font-body: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
 
 html {
   scrollbar-gutter: stable;
 }
 
-body {}
+html,
+body {
+  font-family: var(--font-body), sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+}
 
 [class*="__container"] {
   max-width: toRem($containerWidth);

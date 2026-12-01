@@ -1,0 +1,74 @@
+.spinner {
+  --spinner-size: 2rem;
+  --spinner-border-width: 0.1875rem;
+  --spinner-color: var(--color-primary, #2563eb);
+  --spinner-track-color: rgb(37 99 235 / 20%);
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: var(--spinner-color);
+
+  &--small {
+    --spinner-size: 1rem;
+    --spinner-border-width: 0.125rem;
+  }
+
+  &--medium {
+    --spinner-size: 2rem;
+    --spinner-border-width: 0.1875rem;
+  }
+
+  &--large {
+    --spinner-size: 3rem;
+    --spinner-border-width: 0.25rem;
+  }
+
+  &--overlay {
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+
+    width: 100%;
+    min-height: 100svh;
+
+    background-color: rgb(0 0 0 / 50%);
+    color: white;
+  }
+
+  &__circle {
+    display: block;
+    width: var(--spinner-size);
+    height: var(--spinner-size);
+    flex: 0 0 var(--spinner-size);
+
+    border: var(--spinner-border-width) solid var(--spinner-track-color);
+    border-top-color: currentColor;
+    border-radius: 50%;
+
+    animation: spinner-rotate 0.8s linear infinite;
+  }
+
+  &__label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &__circle {
+      animation-duration: 1.5s;
+    }
+  }
+}
+
+@keyframes spinner-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}

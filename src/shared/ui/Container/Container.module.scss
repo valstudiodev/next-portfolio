@@ -1,0 +1,9 @@
+@use 'sass:math';
+@use '@/shared/styles/settings/settings' as *;
+
+.container {
+  width: 100%;
+  max-width: toRem($containerWidth);
+  margin-inline: auto;
+  padding-inline: toRem(math.div($containerPadding, 2));
+}

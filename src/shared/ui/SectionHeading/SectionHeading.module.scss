@@ -1,0 +1,43 @@
+@use '../../../shared/styles/settings/settings' as *;
+@use '../../../app/styles/themes' as *;
+
+.sectionHeading {
+  display: flex;
+  flex-direction: column;
+  gap: toRem(20);
+  padding-block: toRem(30);
+
+  &--centered {
+    align-items: center;
+  }
+
+  &--left {
+    align-items: flex-start;
+  }
+
+  &--right {
+    align-items: flex-end;
+  }
+
+  &__label {
+    text-transform: uppercase;
+    @include adaptiveValue('font-size', 16, 14);
+    color: var(--color-neon-cyan);
+  }
+
+  &__title {
+    @include adaptiveValue('font-size', 48, 34);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: toRem(4);
+    flex-wrap: wrap;
+  }
+
+  &__accent {
+    color: transparent;
+    -webkit-text-stroke: toRem(1) var(--color-accent-primary);
+    text-transform: capitalize;
+  }
+}

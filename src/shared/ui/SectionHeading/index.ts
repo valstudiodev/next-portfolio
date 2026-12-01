@@ -1,0 +1,1 @@
+export { default as SectionHeading } from '@/shared/ui/SectionHeading/SectionHeading'

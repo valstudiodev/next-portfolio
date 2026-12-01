@@ -6,11 +6,14 @@ import { getMessages } from 'next-intl/server';
 
 import { StoreProvider } from '@/app/providers/StoreProvider';
 import { routing } from '@/i18n/routing';
-
-import './globals.css';
-import '@/app/styles/globals.scss';
 import { Header } from '@/widgets/Header';
 import { InputModeProvider } from '../providers/InputModeProvider';
+import { Footer } from '@/widgets/Footer';
+import Wrapper from '@/shared/ui/Wrapper/Wrapper';
+import Page from '@/shared/ui/Page/Page';
+import { ScrollToTop } from '../providers/ScrollToTop';
+import './globals.css';
+import '@/app/styles/globals.scss';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -56,18 +59,23 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale}
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable}`}
     >
-      <body className="min-h-full flex flex-col">
-        <InputModeProvider>
-          <StoreProvider>
-            <NextIntlClientProvider messages={messages}>
-              <Header />
-              {children}
-            </NextIntlClientProvider>
-          </StoreProvider>
-        </InputModeProvider>
-
+      <body>
+        <Wrapper>
+          <InputModeProvider>
+            <StoreProvider>
+              <NextIntlClientProvider messages={messages}>
+                <Header />
+                <Page>
+                  <ScrollToTop />
+                  {children}
+                </Page>
+                <Footer />
+              </NextIntlClientProvider>
+            </StoreProvider>
+          </InputModeProvider>
+        </Wrapper>
       </body>
     </html>
   );

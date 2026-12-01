@@ -1,0 +1,1 @@
+export { default as Section } from '@/shared/ui/Section/Section'

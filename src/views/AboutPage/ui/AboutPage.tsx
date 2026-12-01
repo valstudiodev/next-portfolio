@@ -1,6 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 
-import styles from './aboutPage.module.scss';
+import styles from './AboutPage.module.scss';
 
 export async function AboutPage() {
   const t = await getTranslations('AboutPage');

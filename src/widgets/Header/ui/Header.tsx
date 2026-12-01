@@ -15,7 +15,7 @@ export function Header() {
           className={styles.header__logo}
           href='/'
         >
-          Portfolio
+          Portfolioooooo
         </Link>
 
         <nav

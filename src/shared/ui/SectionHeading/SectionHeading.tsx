@@ -1,5 +1,5 @@
 import styles from "@/shared/ui/SectionHeading/SectionHeading.module.scss";
-import { getTranslations } from "next-intl/server";
+// import { getTranslations } from "next-intl/server";
 
 export type TitleType =
   | 'h1'

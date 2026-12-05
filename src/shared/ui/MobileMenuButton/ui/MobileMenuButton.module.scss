@@ -1,0 +1,27 @@
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
+
+body[data-menu-open].mobileMenu {}
+
+.mobileMenuButton {
+  position: relative;
+  background-color: transparent;
+  border: toRem(1) solid var(--color-accent-deep);
+  border-radius: toRem(20);
+  padding-block: toRem(10);
+  padding-inline: toRem(5);
+  width: toRem(60);
+  z-index: 5;
+  overflow: hidden;
+  z-index: 30;
+  flex-shrink: 0;
+
+  &--open {
+    background-color: var(--color-accent-primary-hover);
+  }
+
+  @media (min-width: toEm(825.98)) {
+    display: none;
+  }
+}

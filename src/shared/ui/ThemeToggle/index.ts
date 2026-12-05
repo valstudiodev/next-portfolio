@@ -1,0 +1,1 @@
+export { default as ThemeToggle } from '@/shared/ui/ThemeToggle/ui/ThemeToggle'

@@ -3,37 +3,41 @@
 import { useLocale } from 'next-intl';
 
 import { usePathname, useRouter } from '@/i18n/navigation';
-import { routing } from '@/i18n/routing';
+import "./languageSwitcher.scss";
 
-export function LanguageSwitcher() {
+interface LanguageSwitcherProps {
+  className?: string;
+}
+
+export function LanguageSwitcher({
+  className = ''
+}: LanguageSwitcherProps) {
+
   const currentLocale = useLocale();
   const pathname = usePathname();
   const router = useRouter();
 
-  function changeLocale(locale: (typeof routing.locales)[number]) {
-    if (locale === currentLocale) {
-      return;
-    }
+  const nextLocale = currentLocale === 'en' ? 'uk' : 'en'
 
-    router.replace(pathname, { locale });
+  const classes = [
+    'language-switcher',
+    className
+  ]
+    .filter(Boolean)
+    .join(' ')
+
+  function changeLocale(): void {
+    router.replace(pathname, { locale: nextLocale });
   }
 
   return (
-    <nav aria-label="Language switcher">
-      <ul>
-        {routing.locales.map((locale) => (
-          <li key={locale}>
-            <button
-              type="button"
-              onClick={() => changeLocale(locale)}
-              aria-current={locale === currentLocale ? 'true' : undefined}
-              disabled={locale === currentLocale}
-            >
-              {locale.toUpperCase()}
-            </button>
-          </li>
-        ))}
-      </ul>
-    </nav>
+    <button
+      type="button"
+      onClick={changeLocale}
+      aria-label={`Switch language to ${nextLocale.toUpperCase()}`}
+      className={classes}
+    >
+      {nextLocale.toUpperCase()}
+    </button>
   );
 }

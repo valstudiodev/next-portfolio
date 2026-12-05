@@ -1,0 +1,84 @@
+@use '@/shared/styles/settings/settings' as *;
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+
+.mainMenu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  @include adaptiveValue('gap', 20, 10);
+  // width: 100%;
+  z-index: 100;
+
+  &__container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    gap: toRem(20);
+  }
+
+  &__logo {
+    color: inherit;
+    font-size: 1.25rem;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  &__btn {
+    z-index: 30;
+    flex-shrink: 0;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    @include adaptiveValue('gap', 20, 10);
+  }
+
+  &__link {}
+
+  &__btnPrimary {
+    z-index: 30;
+  }
+
+  &__wrap {
+    display: flex;
+    align-items: center;
+    @include adaptiveValue('gap', 20, 10);
+
+    @media (max-width: toEm(825)) {
+      flex-grow: 1;
+      justify-content: flex-end;
+    }
+  }
+
+  @media (max-width: 40rem) {
+    &__container {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 1rem;
+      padding-block: 1rem;
+    }
+
+    &__nav {
+      width: 100%;
+    }
+
+    &__list {
+      gap: 1rem;
+    }
+  }
+
+  @media (max-width: toEm(825)) {
+    .mainMenu__logo {}
+
+    .mainMenu__button {}
+
+    .mainMenu__btnPrimary {
+      // flex-grow: 1;
+      // justify-content: center;
+    }
+  }
+}

@@ -28,6 +28,8 @@
   --color-neon-purple: hsla(271, 91%, 65%, 0.3);
   --color-neon-cyan: rgba(0, 255, 255, 0.25);
 
+  --color-deep-emerald-gradient: linear-gradient(135deg, #047857 0%, #059669 50%, #34d399 100%);
+
   --color-cart-gradient-dark: linear-gradient(to top,
       #1E1E1E 0%,
       rgba(30, 30, 30, 0.85) 40%,
@@ -75,6 +77,11 @@ html[data-theme="light"] {
 
   --color-neon-purple: hsla(271, 81%, 55%, 0.18);
   --color-neon-cyan: rgba(0, 173, 205, 0.18);
+
+  --color-deep-emerald-gradient: linear-gradient(135deg, #047857 0%, #059669 50%, #34d399 100%);
+
+  --color-soft-aqua-gradient: linear-gradient(90deg, #047857 0%, #34d399 65%, #5eead4 100%);
+  --color-emerald-flow-gradient: linear-gradient(110deg, #047857 0%, #34d399 55%, #5eead4 100%);
 
   --color-card-gradient: linear-gradient(to top,
       #F1F5F9 0%,

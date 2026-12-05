@@ -1,0 +1,1 @@
+export { default as ButtonBasic } from '@/shared/ui/ButtonBasic/ui/ButtonBasic'

@@ -1,0 +1,1 @@
+export { default as MobileMenu } from '@/shared/ui/MobileMenuButton/ui/MobileMenuButton'

@@ -1,0 +1,9 @@
+@use '@/shared/styles/settings/settings' as *;
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+
+.logo {
+  font-size: toRem(18);
+  font-weight: 700;
+  z-index: 30;
+}

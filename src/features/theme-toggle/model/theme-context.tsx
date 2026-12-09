@@ -28,14 +28,10 @@ const themeScript = `
   try {
     var savedTheme = localStorage.getItem('${THEME_STORAGE_KEY}');
 
-    var systemTheme = window.matchMedia(
-      '(prefers-color-scheme: dark)'
-    ).matches ? 'dark' : 'light';
-
     var theme =
       savedTheme === 'light' || savedTheme === 'dark'
         ? savedTheme
-        : systemTheme;
+        : 'dark';
 
     document.documentElement.dataset.theme = theme;
     document.documentElement.style.colorScheme = theme;

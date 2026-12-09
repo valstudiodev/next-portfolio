@@ -1,0 +1,60 @@
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
+
+.projects-filter {
+  @include adaptiveValue('padding-block', 50, 25);
+
+  &__list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    @include adaptiveValue('gap', 40, 20);
+    padding-bottom: toRem(6);
+    border-bottom: toRem(1) solid var(--color-border);
+  }
+
+  &__item {
+    position: relative;
+    transition: color 0.3s;
+    padding-bottom: toRem(4);
+
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: toRem(1);
+      background-color: var(--color-accent-tertiary);
+      transition: width 0.3s;
+      will-change: width;
+      pointer-events: none;
+    }
+
+    @include hover {
+      color: var(--color-accent-primary);
+    }
+
+    &.is-active {
+      color: var(--color-accent-primary);
+
+      &::after {
+        width: 100%;
+      }
+    }
+  }
+
+  &__icon {
+    color: inherit;
+    line-height: 0;
+  }
+
+  &__button {
+    display: flex;
+    align-items: center;
+    gap: toRem(4);
+    flex-shrink: 0;
+    text-transform: uppercase;
+  }
+}

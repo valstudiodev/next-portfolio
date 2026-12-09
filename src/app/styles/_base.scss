@@ -1,6 +1,6 @@
 @use "sass:math";
-@use '../../shared/styles/settings/settings' as *;
-@use '../../shared/styles/settings/reset' as *;
+@use '@/shared/styles/settings/settings' as *;
+@use '@/shared/styles/settings/reset' as *;
 
 :root {
   --font-body: var(--font-geist-sans);
@@ -9,6 +9,9 @@
 
 html {
   scrollbar-gutter: stable;
+  scroll-behavior: smooth;
+  scroll-padding-top: toRem(90);
+  scroll-snap-type: none;
 }
 
 html,

@@ -1,29 +1,34 @@
 import { getTranslations } from 'next-intl/server';
+import { LogoAnimated } from '@/shared/ui/LogoAnimated';
+import HeroBackground from '@/widgets/HeroSection/HeroBackground/HeroBackground';
+import { HeroSection } from '@/widgets/HeroSection';
+import { ProjectsSection } from '@/widgets/ProjectsSection';
+import { SkillsSection } from '@/widgets/SkillsSection';
+import { AboutSection } from '@/widgets/AboutSection';
+import { ContactsSection } from '@/widgets/ContactsSection';
+import './homePage.scss';
 
-import styles from './HomePage.module.scss';
-import { SectionHeading } from '@/shared/ui/SectionHeading';
-import { ButtonBasic } from '@/shared/ui/ButtonBasic';
+interface HomePageProps {
+  className?: string
+}
 
+export function HomePage({
+  className = ''
+}: HomePageProps) {
+  const homePage = 'home-page'
 
-
-export async function HomePage() {
-  const t = await getTranslations('HomePage');
+  const t = getTranslations('HomePage');
 
   return (
-    <div className={styles.homePage}>
-      <SectionHeading
-        label={t('description')}
-        title={t('title')}
-        titleLabel='developer'
-        titleType='h2'
-        index={0}
-      />
-      <ButtonBasic
-        variant='secondary'
-        to='/about'
-      >
-        Button
-      </ButtonBasic>
+    <div className={`${homePage} ${className}`}>
+      <HeroBackground />
+      <LogoAnimated />
+
+      <HeroSection />
+      <ProjectsSection />
+      <SkillsSection />
+      <AboutSection />
+      <ContactsSection />
     </div>
   );
 }

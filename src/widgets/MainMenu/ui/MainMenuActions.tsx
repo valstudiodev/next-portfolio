@@ -1,6 +1,6 @@
 import styles from "./MainMenu.module.scss";
 import DesktopLanguageSwitcher from "../DesktopNavigation/DesktopLanguageSwitcher";
-import { ThemeToggle } from "@/shared/ui/ThemeToggle";
+import { ThemeToggle } from "@/features/theme-toggle";
 
 interface MainMenuActionsProps {
   className?: string;

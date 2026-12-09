@@ -3,14 +3,18 @@ import styles from "./Section.module.scss";
 interface SectionProps {
   children: React.ReactNode;
   className?: string;
+  id?: string;
 }
 
 function Section({
   className = '',
-  children
+  children,
+  id
 }: SectionProps) {
   return (
-    <section className={[styles.section, className].filter(Boolean).join(' ')}>
+    <section
+      id={id}
+      className={[styles.section, className].filter(Boolean).join(' ')}>
       {children}
     </section>
   );

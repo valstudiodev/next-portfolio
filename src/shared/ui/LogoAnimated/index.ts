@@ -1,0 +1,1 @@
+export { default as LogoAnimated } from '@/shared/ui/LogoAnimated/ui/LogoAnimated'

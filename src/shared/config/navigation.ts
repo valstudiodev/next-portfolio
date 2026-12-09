@@ -1,5 +1,5 @@
 export type NavigationItem = {
-  href: string;
+  href: `#${string}`;
   labelKey: string;
   // icon?: string;
   // requiredPermission?: string;
@@ -7,8 +7,9 @@ export type NavigationItem = {
 }
 
 export const navigationItems: NavigationItem[] = [
-  { href: '/', labelKey: 'home' },
-  { href: '/about', labelKey: 'about' },
-  { href: '/projects', labelKey: 'projects' },
-  { href: '/contacts', labelKey: 'contacts' }
+  { href: '#home', labelKey: 'home' },
+  { href: '#about', labelKey: 'about' },
+  { href: '#projects', labelKey: 'projects' },
+  { href: '#contacts', labelKey: 'contacts' },
+  { href: '#skills', labelKey: 'skills' }
 ]

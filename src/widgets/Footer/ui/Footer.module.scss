@@ -1,26 +1,38 @@
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
+
 .footer {
   margin-top: auto;
-  border-top: 1px solid rgb(228 228 231);
-  background-color: #fafafa;
+  border-top: toRem(1) solid var(--color-surface-raised);
+  background-color: var(--color-background);
+  z-index: 100;
+  color: var(--color-text-primary);
 
   &__container {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 2rem;
-    min-height: 8rem;
+    @include adaptiveValue('gap', 30, 15);
+    @include adaptiveValue('padding-block', 30, 20);
   }
 
   &__brand {
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    gap: toRem(20);
   }
 
   &__logo {
     color: inherit;
     font-size: 1.125rem;
     font-weight: 700;
+    @include adaptiveValue('font-size', 34, 26);
+
+    span {
+      color: transparent;
+      -webkit-text-stroke: toRem(1) var(--color-accent-primary);
+    }
   }
 
   &__copyright {
@@ -28,15 +40,14 @@
     font-size: 0.875rem;
   }
 
-  &__nav {
-    overflow-x: auto;
-  }
+  &__nav {}
 
   &__list {
     display: flex;
     align-items: center;
     gap: 1.25rem;
     white-space: nowrap;
+    flex-wrap: wrap;
   }
 
   &__item {
@@ -44,12 +55,11 @@
   }
 
   &__link {
-    color: #52525b;
     font-size: 0.875rem;
     transition: color 0.2s ease;
 
-    &:hover {
-      color: #18181b;
+    @include hover {
+      color: var(--color-text-muted);
     }
 
     &:focus-visible {

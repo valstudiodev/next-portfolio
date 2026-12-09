@@ -1,0 +1,1 @@
+export { default as ProjectCard } from '@/entities/project-card/ui/ProjectCard'

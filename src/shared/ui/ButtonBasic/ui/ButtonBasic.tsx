@@ -31,13 +31,13 @@ function ButtonBasic({
         className={combinedClasses}
       >
         {leftIcon && (
-          <span className={`${buttonBasic}__icon`}>
+          <span className={`${buttonBasic}__icon ${buttonBasic}__icon--left`}>
             {leftIcon}
           </span>
         )}
         {children}
         {rightIcon && (
-          <span className={`${buttonBasic}__icon`}>
+          <span className={`${buttonBasic}__icon ${buttonBasic}__icon--right`}>
             {rightIcon}
           </span>
         )}
@@ -52,13 +52,13 @@ function ButtonBasic({
       {...props}
     >
       {leftIcon && (
-        <span className={`${buttonBasic}__icon`}>
+        <span className={`${buttonBasic}__icon ${buttonBasic}__icon--left`}>
           {leftIcon}
         </span>
       )}
       {children}
       {rightIcon && (
-        <span className={`${buttonBasic}__icon`}>
+        <span className={`${buttonBasic}__icon ${buttonBasic}__icon--right`}>
           {rightIcon}
         </span>
       )}

@@ -1,6 +1,5 @@
 import { NavigationItem } from "@/shared/config/navigation";
 import styles from "./DesktopNavigation.module.scss";
-import Link from "next/link";
 import { useTranslations } from "next-intl";
 
 interface DesktopNavigationProps {
@@ -35,7 +34,7 @@ function DesktopNavigation({
               className={styles.desktopNavigation__item}
               key={item.href}
             >
-              <Link
+              <a
                 className={styles.desktopNavigation__link}
                 href={item.href}
               >
@@ -47,7 +46,7 @@ function DesktopNavigation({
                 >
                   {number}
                 </span>
-              </Link>
+              </a>
             </li>
           );
         })}

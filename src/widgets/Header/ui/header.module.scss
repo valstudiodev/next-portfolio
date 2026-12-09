@@ -1,9 +1,36 @@
-@use '../../../app/styles/themes' as *;
-@use '../../../shared/styles/settings/input-mode' as *;
-@use '../../../shared/styles/settings/settings' as *;
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
 
 .header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
   padding-block: toRem(8);
+  z-index: 10000;
+  transition: translate 0.3s ease;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: var(--color-background);
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.3s;
+    z-index: -1;
+  }
+
+  &--scrolled {
+    // translate: 0 -100%;
+
+    &::before {
+      opacity: 1;
+      box-shadow: var(--color-box-shadow-glow);
+    }
+  }
 
   &__container {
     width: 100%;

@@ -1,0 +1,67 @@
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
+
+.dom-practice {
+  padding-block: toRem(200);
+  display: flex;
+  flex-direction: column;
+  gap: toRem(40);
+
+  &__title {
+    font-size: toRem(40);
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    gap: toRem(20);
+  }
+
+  &__text {}
+
+  &__input {
+    border: toRem(1) solid var(--color-border);
+    padding-block: toRem(16);
+    padding-left: toRem(16);
+    border-radius: toRem(4);
+  }
+
+  &__button {
+    background-color: var(--color-accent-primary);
+    padding-block: toRem(10);
+    border-radius: toRem(10);
+    transition: background-color 0.3s;
+
+    @include hover {
+      background-color: var(--color-accent-primary-hover);
+    }
+  }
+}
+
+
+.overlay {
+  // opacity: 0;
+  // visibility: hidden;
+  // transition: opacity 0.3s ease;
+
+  .active {
+    // opacity: 1;
+    // visibility: visible;
+    background-color: red;
+  }
+}
+
+.div {
+  width: 200px;
+  height: toRem(200);
+  background-color: #fff;
+}
+
+.box {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  background-color: red;
+  z-index: 200000;
+}

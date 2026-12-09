@@ -1,12 +1,17 @@
-@use '../../../app/styles/themes' as *;
-@use '../../../shared/styles/settings/input-mode' as *;
-@use '../../../shared/styles/settings/settings' as *;
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
 
 
 .language-switcher {
   z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: toRem(4);
+  transition: color 0.3s;
 
   &__btn {
+
     // font-size: toRem(12);
     // background-color: transparent;
     // border: toRem(1) solid var(--color-accent-secondary);
@@ -18,7 +23,15 @@
     // width: toRem(40);
     // height: toRem(40);
     // transition: border-color 0.3s;
+  }
 
+  &__value {
+    font-size: toRem(14);
+  }
 
+  &__icon {}
+
+  @include hover {
+    color: var(--color-accent-primary);
   }
 }

@@ -1,0 +1,1 @@
+export { default as HeroContent } from '@/widgets/HeroSection/HeroContent/ui/HeroContent'

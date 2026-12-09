@@ -1,1 +1,1 @@
-export { default as SectionHeading } from '@/shared/ui/SectionHeading/SectionHeading'
+export { default as SectionHeading } from '@/shared/ui/SectionHeading/ui/SectionHeading'

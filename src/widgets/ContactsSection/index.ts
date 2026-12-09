@@ -1,0 +1,1 @@
+export { default as ContactsSection } from '@/widgets/ContactsSection/ui/ContactsSection'

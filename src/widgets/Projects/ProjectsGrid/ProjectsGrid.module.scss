@@ -1,0 +1,18 @@
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
+@use '@/shared/styles/mixins/grid' as *;
+
+
+.projectsGrid {
+
+
+  &__list {
+    @include grid-adaptive($size: toRem(500));
+    @include adaptiveValue('gap', 30, 20);
+  }
+
+  &__item {
+    width: 100%;
+  }
+}

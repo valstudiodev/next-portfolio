@@ -14,6 +14,7 @@ import Page from '@/shared/ui/Page/Page';
 import { ScrollToTop } from '../providers/ScrollToTop';
 import './globals.css';
 import '@/app/styles/globals.scss';
+import { ThemeProvider } from '@/features/theme-toggle/model/theme-context';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -32,6 +33,7 @@ export const metadata: Metadata = {
   },
   description: 'Web developer portfolio',
 };
+
 
 type LocaleLayoutProps = {
   children: React.ReactNode;
@@ -60,22 +62,25 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       className={`${geistSans.variable} ${geistMono.variable}`}
+      suppressHydrationWarning
     >
       <body>
-        <Wrapper>
-          <InputModeProvider>
-            <StoreProvider>
-              <NextIntlClientProvider messages={messages}>
-                <Header />
-                <Page>
-                  <ScrollToTop />
-                  {children}
-                </Page>
-                <Footer />
-              </NextIntlClientProvider>
-            </StoreProvider>
-          </InputModeProvider>
-        </Wrapper>
+        <ThemeProvider>
+          <Wrapper>
+            <InputModeProvider>
+              <StoreProvider>
+                <NextIntlClientProvider messages={messages}>
+                  <Header />
+                  <Page>
+                    <ScrollToTop />
+                    {children}
+                  </Page>
+                  <Footer />
+                </NextIntlClientProvider>
+              </StoreProvider>
+            </InputModeProvider>
+          </Wrapper>
+        </ThemeProvider>
       </body>
     </html>
   );

@@ -15,7 +15,7 @@ export function Footer(): React.JSX.Element {
       <Container className={styles.footer__container}>
         <div className={styles.footer__brand}>
           <Link href="/" className={styles.footer__logo}>
-            Portfolio
+            Valentyn <span>Tkachenko</span>
           </Link>
 
           <p className={styles.footer__copyright}>
@@ -30,9 +30,9 @@ export function Footer(): React.JSX.Element {
           <ul className={styles.footer__list}>
             {navigationItems.map((item) => (
               <li className={styles.footer__item} key={item.href}>
-                <Link className={styles.footer__link} href={item.href}>
+                <a className={styles.footer__link} href={item.href}>
                   {t(item.labelKey)}
-                </Link>
+                </a>
               </li>
             ))}
           </ul>

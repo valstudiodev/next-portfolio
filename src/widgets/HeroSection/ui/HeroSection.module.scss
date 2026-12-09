@@ -1,0 +1,18 @@
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
+
+.heroSection {
+  position: relative;
+  @include adaptiveValue('padding-top', 300, 150);
+  height: 100dvh;
+  // height: toRem(2000);
+
+  &__container {
+    width: 100%;
+  }
+
+  &__background {}
+
+  &__content {}
+}

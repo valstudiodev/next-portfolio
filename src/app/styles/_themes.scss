@@ -40,9 +40,9 @@
       rgba(46, 46, 46, 0.85) 40%,
       rgba(46, 46, 46, 0.4) 70%,
       rgba(46, 46, 46, 0) 100%);
-  --color-box-shadow-glow: 0 0 10px rgba(0, 255, 194, 0.5),
-    0 0 20px rgba(0, 255, 194, 0.3),
-    0 10px 30px rgba(0, 0, 0, 0.5);
+  --color-box-shadow-glow: 0 0 8px rgba(0, 255, 194, 0.5),
+    0 0 5px rgba(0, 255, 194, 0.3),
+    0 10px 20px rgba(0, 0, 0, 0.5);
 }
 
 html[data-theme="light"] {

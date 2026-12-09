@@ -1,7 +1,7 @@
 'use client';
 
 import { useLocale } from 'next-intl';
-
+import { Globe } from "lucide-react";
 import { usePathname, useRouter } from '@/i18n/navigation';
 import "./languageSwitcher.scss";
 
@@ -12,6 +12,7 @@ interface LanguageSwitcherProps {
 export function LanguageSwitcher({
   className = ''
 }: LanguageSwitcherProps) {
+  const languageSwitcher = 'language-switcher'
 
   const currentLocale = useLocale();
   const pathname = usePathname();
@@ -20,7 +21,7 @@ export function LanguageSwitcher({
   const nextLocale = currentLocale === 'en' ? 'uk' : 'en'
 
   const classes = [
-    'language-switcher',
+    languageSwitcher,
     className
   ]
     .filter(Boolean)
@@ -37,7 +38,16 @@ export function LanguageSwitcher({
       aria-label={`Switch language to ${nextLocale.toUpperCase()}`}
       className={classes}
     >
-      {nextLocale.toUpperCase()}
+      <span
+        aria-hidden='true'
+        className={`${languageSwitcher}__icon`}>
+        <Globe size={18} />
+      </span>
+      <span
+        className={`${languageSwitcher}__value`}
+      >
+        {nextLocale.toUpperCase()}
+      </span>
     </button>
   );
 }

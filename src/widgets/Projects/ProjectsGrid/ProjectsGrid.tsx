@@ -1,0 +1,46 @@
+import { ProjectCard } from "@/entities";
+import styles from "./ProjectsGrid.module.scss";
+import { ProjectCardData } from "@/entities/project-card/model/project-card.type";
+import useIntersectionObserver from "@/shared/hooks/useIntersectionObserver";
+import { useRef } from "react";
+import useParallax from "@/shared/hooks/useParallax";
+
+interface ProjectsGridProps {
+  projects: ProjectCardData[];
+  className?: string;
+}
+
+function ProjectsGrid({
+  projects,
+  className = ''
+}: ProjectsGridProps) {
+
+  const classes = [
+    styles.projectsGrid,
+    className
+  ]
+    .filter(Boolean)
+    .join(' ')
+
+  return (
+    <div
+      data-projects-pin
+      className={classes}>
+      <ul
+        data-projects-track
+        className={styles.projectsGrid__list}>
+        {projects.map((project) => (
+          <li
+            className={styles.projectsGrid__item}
+            key={project.id}
+          >
+            <ProjectCard
+              project={project} />
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+export default ProjectsGrid;

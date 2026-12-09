@@ -1,7 +1,8 @@
 {
   "HomePage": {
-    "title": "Портфоліо",
-    "description": "Портфоліо веброзробника"
+    "titlePrefix": "Привіт, я",
+    "name": "Валентин",
+    "description": "Я створюю продумані цифрові рішення для вебу."
   },
   "AboutPage": {
     "title": "Про мене",
@@ -19,10 +20,14 @@
     "home": "Головна",
     "about": "Про мене",
     "projects": "Проєкти",
-    "contacts": "Контакти"
+    "contacts": "Контакти",
+    "skills": "Навички"
   },
   "Footer": {
     "copyright": "© 2026 Усі права захищені.",
     "navigationLabel": "Навігація у футері"
+  },
+  "Buttons": {
+    "letsTalk": "Поговорімо"
   }
 }

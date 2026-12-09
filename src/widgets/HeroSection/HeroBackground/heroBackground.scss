@@ -1,0 +1,157 @@
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
+
+.hero-background {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+  background-color: var(--color-background);
+
+  &__orbs {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  &__orb {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    will-change: transform;
+
+    &--teal {
+      top: -24vmax;
+      left: -20vmax;
+      width: 68vmax;
+      height: 68vmax;
+      background: radial-gradient(circle,
+          rgba(13, 148, 136, 0.28) 0%,
+          rgba(13, 148, 136, 0.16) 28%,
+          rgba(13, 148, 136, 0.06) 52%,
+          transparent 74%);
+    }
+
+    &--green {
+      top: 15%;
+      right: -22vmax;
+      width: 64vmax;
+      height: 64vmax;
+      background: radial-gradient(circle,
+          rgba(5, 150, 105, 0.24) 0%,
+          rgba(5, 150, 105, 0.13) 30%,
+          rgba(5, 150, 105, 0.05) 55%,
+          transparent 76%);
+    }
+
+    &--lime {
+      bottom: -34vmax;
+      left: 14%;
+      width: 60vmax;
+      height: 60vmax;
+      background: radial-gradient(circle,
+          rgba(101, 163, 13, 0.16) 0%,
+          rgba(101, 163, 13, 0.08) 32%,
+          rgba(101, 163, 13, 0.03) 56%,
+          transparent 76%);
+    }
+  }
+
+  &__center-glow {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    left: 50%;
+    width: min(88vw, 1100px);
+    height: min(88vw, 1100px);
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background:
+      radial-gradient(ellipse at center,
+        rgba(15, 118, 110, 0.18) 0%,
+        rgba(8, 73, 67, 0.12) 28%,
+        rgba(3, 20, 19, 0.08) 48%,
+        transparent 72%);
+    filter: blur(12px);
+  }
+
+  &__grid {
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    opacity: 0.7;
+    background-image:
+      linear-gradient(to right,
+        rgba(148, 163, 184, 0.16) toRem(1),
+        transparent toRem(1)),
+      linear-gradient(to bottom,
+        rgba(148, 163, 184, 0.16) toRem(1),
+        transparent toRem(1));
+    background-size: toRem(72) toRem(72);
+    mask-image:
+      linear-gradient(to bottom,
+        transparent 0%,
+        rgba(0, 0, 0, 0.9) 16%,
+        rgba(0, 0, 0, 0.9) 82%,
+        transparent 100%),
+      radial-gradient(ellipse at center,
+        black 0%,
+        rgba(0, 0, 0, 0.9) 50%,
+        transparent 100%);
+    mask-composite: intersect;
+  }
+
+  &__overlay {
+    position: absolute;
+    z-index: 3;
+    inset: 0;
+    background:
+      linear-gradient(to bottom,
+        rgba(3, 5, 4, 0.08) 0%,
+        rgba(3, 5, 4, 0.16) 50%,
+        rgba(3, 5, 4, 0.72) 100%),
+      radial-gradient(ellipse at center,
+        transparent 24%,
+        rgba(0, 0, 0, 0.46) 100%);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-background {
+    &__grid {
+      opacity: 0.11;
+      background-size: 46px 46px;
+    }
+
+    &__orb {
+      &--teal {
+        top: -18vmax;
+        left: -30vmax;
+        width: 78vmax;
+        height: 78vmax;
+      }
+
+      &--green {
+        top: 25%;
+        right: -35vmax;
+        width: 72vmax;
+        height: 72vmax;
+      }
+
+      &--lime {
+        bottom: -34vmax;
+        left: 2%;
+        width: 70vmax;
+        height: 70vmax;
+      }
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-background__orb {
+    will-change: auto;
+  }
+}

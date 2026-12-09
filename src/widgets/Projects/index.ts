@@ -1,0 +1,1 @@
+export { default as ProjectsGrid } from '@/widgets/Projects/ProjectsGrid/ProjectsGrid'

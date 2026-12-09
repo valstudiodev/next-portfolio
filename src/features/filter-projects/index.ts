@@ -1,0 +1,1 @@
+export { default as ProjectsFilters } from '@/features/filter-projects/ui/ProjectsFilters/ProjectsFilters'

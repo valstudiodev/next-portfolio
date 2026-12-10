@@ -10,8 +10,7 @@ import { ProjectsFilters } from "@/features/filter-projects";
 import { useState } from "react";
 import { ProjectCategory } from "../model/projects.types";
 import { projectsData } from "../model/projects.data";
-import { FolderOpen, FolderCog, BriefcaseBusiness, FolderUsers } from "lucide-react";
-import HeroBackground from "@/widgets/HeroSection/HeroBackground/HeroBackground";
+import { FolderOpen } from "lucide-react";
 
 interface ProjectsSectionProps {
   className?: string;
@@ -46,6 +45,7 @@ function ProjectsSection({
       id="projects"
       className={classes}
       data-stacking-section
+      data-stacking-content-sized
     >
       <Container
         data-stacking-content

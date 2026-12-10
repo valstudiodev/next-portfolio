@@ -71,6 +71,8 @@ function useStackingEffect({
 
         const opacity = 1 - progress * 0.2;
 
+        if (section.hasAttribute('data-stacking-content-sized')) return
+
         section.style.setProperty(
           '--stack-progress',
           String(progress)

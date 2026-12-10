@@ -6,6 +6,8 @@
   height: 100dvh;
   // z-index: 100;
   background-color: var(--color-background);
+  border-top: toRem(2) solid var(--color-border);
+  border-radius: toRem(20) toRem(20) toRem(0) toRem(0);
 
   &__container {
     width: 100%;

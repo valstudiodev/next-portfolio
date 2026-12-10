@@ -11,6 +11,7 @@ import { useState } from "react";
 import { ProjectCategory } from "../model/projects.types";
 import { projectsData } from "../model/projects.data";
 import { FolderOpen, FolderCog, BriefcaseBusiness, FolderUsers } from "lucide-react";
+import HeroBackground from "@/widgets/HeroSection/HeroBackground/HeroBackground";
 
 interface ProjectsSectionProps {
   className?: string;
@@ -25,7 +26,7 @@ function ProjectsSection({
 
   const classes = [
     styles.projectsSection,
-    className
+    className,
   ]
     .filter(Boolean)
     .join(' ')
@@ -43,8 +44,12 @@ function ProjectsSection({
   return (
     <Section
       id="projects"
-      className={classes}>
-      <Container className={styles.projectsSection__container}>
+      className={classes}
+      data-stacking-section
+    >
+      <Container
+        data-stacking-content
+        className={`${styles.projectsSection__container}`}>
         <SectionHeading
           label="selected work"
           title="my"

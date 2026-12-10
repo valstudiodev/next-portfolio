@@ -4,7 +4,8 @@
 
 .contactsSection {
   height: 100dvh;
-  z-index: 100;
+  // z-index: 100;
+  background-color: var(--color-background);
 
   &__container {
     width: 100%;

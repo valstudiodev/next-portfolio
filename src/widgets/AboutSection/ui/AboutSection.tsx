@@ -16,7 +16,7 @@ function AboutSection({
 
   const classes = [
     styles.aboutSection,
-    className
+    className,
   ]
     .filter(Boolean)
     .join(' ')
@@ -25,16 +25,19 @@ function AboutSection({
     <Section
       aria-labelledby="about-title"
       id='about'
-      className={classes}>
-      <Container className={styles.aboutSection__container}>
+      className={classes}
+      data-stacking-section
+    >
+      <Container
+        data-stacking-content
+        className={styles.aboutSection__container}>
         <SectionHeading
           label="who i am"
           title="About"
           titleLabel="me"
           labelIcon={<UserRoundCheck size={18} />}
         />
-        {/* <DomPractice /> */}
-        <ParallaxPractice />
+
       </Container>
     </Section>
   );

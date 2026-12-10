@@ -1,0 +1,64 @@
+.stacking {
+
+  &__section {
+    position: sticky;
+    top: 100px;
+    height: 100svh;
+    padding: 20px;
+  }
+
+  &__content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    // min-height: 100svh;
+    height: 100%;
+
+    border-radius: 20px 20px 0 0;
+
+    // animation: card-scale linear both;
+    // animation-timeline: view();
+    // animation-range: exit 0% exit 100%;
+
+    transform: scale(var(--card-scale, 1));
+    transform-origin: center top;
+    will-change: transform;
+
+    // filter: brightness(calc(1 - var(--stack-progress, 0) * 0.2));
+
+    h2 {
+      font-size: clamp(40px, 8vw, 100px);
+      color: #fff;
+    }
+  }
+
+  @keyframes card-scale {
+    to {
+      // scale: 0.9;
+    }
+  }
+
+  .card {
+    &--hero {
+      z-index: 1;
+      background: #252525;
+    }
+
+    &--about {
+      z-index: 2;
+      background: #444;
+    }
+
+    &--projects {
+      z-index: 3;
+      background: #777;
+    }
+
+    &--contacts {
+      z-index: 4;
+      background: #a33;
+    }
+  }
+}

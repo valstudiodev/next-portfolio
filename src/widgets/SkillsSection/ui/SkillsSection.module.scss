@@ -4,7 +4,9 @@
 
 .skillsSection {
   height: 100svh;
-  z-index: 100;
+  // z-index: 100;
+  background-color: var(--color-background);
+
 
   &__container {
     width: 100%;

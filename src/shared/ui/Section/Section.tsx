@@ -9,10 +9,12 @@ interface SectionProps {
 function Section({
   className = '',
   children,
-  id
+  id,
+  ...props
 }: SectionProps) {
   return (
     <section
+      {...props}
       id={id}
       className={[styles.section, className].filter(Boolean).join(' ')}>
       {children}

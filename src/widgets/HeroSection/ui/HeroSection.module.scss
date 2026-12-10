@@ -5,7 +5,7 @@
 .heroSection {
   position: relative;
   @include adaptiveValue('padding-top', 300, 150);
-  height: 100dvh;
+  height: 100svh;
   // height: toRem(2000);
 
   &__container {

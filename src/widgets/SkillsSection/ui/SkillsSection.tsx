@@ -15,7 +15,7 @@ function SkillsSection({
 
   const classes = [
     styles.skillsSection,
-    className
+    className,
   ]
     .filter(Boolean)
     .join(' ')
@@ -23,8 +23,12 @@ function SkillsSection({
   return (
     <Section
       id="skills"
-      className={classes}>
-      <Container className={styles.skillsSection__container}>
+      className={classes}
+      data-stacking-section
+    >
+      <Container
+        data-stacking-content
+        className={styles.skillsSection__container}>
         <SectionHeading
           label="toolkit"
           title="my"

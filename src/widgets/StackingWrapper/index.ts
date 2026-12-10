@@ -1,0 +1,1 @@
+export { default as StackingWrapper } from '@/widgets/StackingWrapper/ui/StackingWrapper'

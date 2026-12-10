@@ -16,7 +16,7 @@ function ContactsSection({
 
   const classes = [
     styles.contactsSection,
-    className
+    className,
   ]
     .filter(Boolean)
     .join(' ')
@@ -24,8 +24,13 @@ function ContactsSection({
   return (
     <Section
       id="contacts"
-      className={classes}>
-      <Container className={styles.contactsSection__container}>
+      className={classes}
+      data-stacking-section
+    >
+
+      <Container
+        data-stacking-content
+        className={styles.contactsSection__container}>
         <SectionHeading
           label="get in touch"
           title="let's"

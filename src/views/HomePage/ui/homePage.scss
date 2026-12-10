@@ -9,4 +9,33 @@
   justify-content: center;
   text-align: center;
 
+  &__wrapper {}
 }
+
+// .stacking {
+//   &__section {
+//     position: sticky;
+//     top: 0;
+
+//     height: 100svh;
+
+//     // Кожна наступна секція вище попередньої.
+//     @for $i from 1 through 6 {
+//       &:nth-child(#{$i}) {
+//         z-index: $i;
+//       }
+//     }
+//   }
+
+//   &__content {
+//     width: 100%;
+//     height: 100%;
+
+//     transform: scale(var(--card-scale, 1));
+//     transform-origin: center top;
+//     // opacity: var(--stack-progress, 0.2);
+//     // filter: brightness(calc(1 - var(--stack-progress, 0) * 0.2));
+
+//     will-change: transform, opacity;
+//   }
+// }

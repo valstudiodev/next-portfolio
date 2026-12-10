@@ -5,6 +5,7 @@ import {
   createContext,
   useCallback,
   useContext,
+  useEffect,
   useSyncExternalStore,
 } from 'react';
 import { useServerInsertedHTML } from 'next/navigation';
@@ -92,6 +93,14 @@ export function ThemeProvider({
       }}
     />
   ));
+
+  useEffect(() => {
+    console.log('ThemeProvider mounted');
+
+    return () => {
+      console.log('ThemeProvider unmounted');
+    };
+  }, []);
 
   const theme = useSyncExternalStore(
     subscribe,

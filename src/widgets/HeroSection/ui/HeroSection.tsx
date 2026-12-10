@@ -19,14 +19,19 @@ async function HeroSection({
 
   const classes = [
     styles.heroSection,
-    className
+    className,
   ]
     .filter(Boolean)
     .join(' ')
 
   return (
-    <Section className={classes}>
-      <Container className={styles.heroSection__container}>
+    <Section
+      className={classes}
+      data-stacking-section
+    >
+      <Container
+        data-stacking-content
+        className={styles.heroSection__container}>
 
         <HeroContent
           className={styles.heroSection__content}

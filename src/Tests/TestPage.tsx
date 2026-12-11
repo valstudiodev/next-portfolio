@@ -1,3 +1,4 @@
+import HorizontalScroll from "./HorisontalScroll/HorizontalScroll";
 import TestStackingCards from "./TestStackingCards/TestStackingCards";
 import './testPage.scss'
 
@@ -6,7 +7,13 @@ function TestPage() {
   return (
     <div className={testPage}>
       <h1 className={`${testPage}__title`}>Test Page</h1>
-      <TestStackingCards />
+
+
+      <HorizontalScroll />
+
+      {/* <TestStackingCards /> */}
+
+
     </div>
   );
 }

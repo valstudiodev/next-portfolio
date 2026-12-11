@@ -28,13 +28,13 @@ function ProjectCard({
 
   const imageRef = useRef<HTMLImageElement | null>(null);
 
-  useParallax({
-    containerRef: cardRef,
-    targetRef: imageRef,
-    speed: 0.2,
-    axis: 'y',
-    isActive: isIntersecting,
-  });
+  // useParallax({
+  //   containerRef: cardRef,
+  //   targetRef: imageRef,
+  //   speed: 0.2,
+  //   axis: 'y',
+  //   isActive: isIntersecting,
+  // });
 
   const classes = [
     projectCard,
@@ -74,11 +74,11 @@ function ProjectCard({
             <Image
               src={project.image.src}
               alt={project.image.alt}
-              // fill
-              width={1430}
-              height={800}
+              fill
+              // width={1430}
+              // height={800}
               className={`${projectCard}__image`}
-              // sizes="(max-width: 768px) 100vw, 50vw"
+              sizes="(max-width: 768px) 100vw, 50vw"
               ref={imageRef}
             />
           </div>

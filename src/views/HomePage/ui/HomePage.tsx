@@ -10,6 +10,7 @@ import { ContactsSection } from '@/widgets/ContactsSection';
 import './homePage.scss';
 import StackingWrapper from '@/widgets/StackingWrapper/ui/StackingWrapper';
 import TestPage from '@/Tests/TestPage';
+import useStackingEffect from '@/shared/hooks/useStackingEffect';
 
 interface HomePageProps {
   className?: string
@@ -22,23 +23,31 @@ export function HomePage({
 
   const t = getTranslations('HomePage');
 
+  // useStackingEffect({
+  //   containerRef,
+  //   minScale: 0.9,
+  //   maxScale: 1,
+  // });
+
   return (
     <div
       data-stacking
       className={`${homePage} ${className}`}>
-      <HeroBackground />
+
+      {/* <HeroBackground /> */}
       <LogoAnimated />
 
-      {/* <StackingWrapper className={`${homePage}__wrapper`}>
-       
-      </StackingWrapper> */}
-      <HeroSection className={`${homePage}__hero`} />
-      <ProjectsSection className={`${homePage}__projects`} />
-      <SkillsSection className={`${homePage}__skills`} />
-      <AboutSection className={`${homePage}__about`} />
-      <ContactsSection className={`${homePage}__contacts`} />
+      <StackingWrapper>
+        <HeroSection className={`${homePage}__hero`} />
+        <ProjectsSection className={`${homePage}__projects`} />
+        <SkillsSection className={`${homePage}__skills`} />
+        <AboutSection className={`${homePage}__about`} />
+        <ContactsSection className={`${homePage}__contacts`} />
+      </StackingWrapper>
 
-      {/* <TestPage /> */}
+
+      {/* <TestPage />
+      <div className='height'></div> */}
     </div>
   );
 }

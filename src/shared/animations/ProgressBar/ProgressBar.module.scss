@@ -1,0 +1,20 @@
+@use '@/shared/styles/settings/settings' as *;
+@use '@/app/styles/themes' as *;
+
+.progressBar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: toRem(4);
+  background: var(--color-accent-deep);
+  transform-origin: left center;
+  transform: scaleX(0);
+
+  animation: page-progress 1ms linear both;
+  animation-timeline: scroll(root block);
+}
+
+@keyframes page-progress {
+  to {
+    transform: scaleX(1);
+  }
+}

@@ -19,8 +19,13 @@
   pointer-events: none;
 
   background-color: var(--color-surface-raised);
-  transform-origin: top right;
-  translate: 100% -100%;
+  transform-origin: top;
+  translate: 0 -100%;
+  will-change:
+    opacity,
+    visibility,
+    translate,
+    clip-path;
   transition:
     opacity 0.3s ease,
     visibility 0.3s,

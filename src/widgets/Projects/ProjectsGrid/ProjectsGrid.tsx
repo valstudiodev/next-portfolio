@@ -26,19 +26,21 @@ function ProjectsGrid({
     <div
       data-projects-pin
       className={classes}>
-      <ul
-        data-projects-track
-        className={styles.projectsGrid__list}>
-        {projects.map((project) => (
-          <li
-            className={styles.projectsGrid__item}
-            key={project.id}
-          >
-            <ProjectCard
-              project={project} />
-          </li>
-        ))}
-      </ul>
+      <div className={styles.projectsGrid__wrap}>
+        <ul
+          data-projects-track
+          className={styles.projectsGrid__list}>
+          {projects.map((project) => (
+            <li
+              className={styles.projectsGrid__item}
+              key={project.id}
+            >
+              <ProjectCard
+                project={project} />
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   );
 }

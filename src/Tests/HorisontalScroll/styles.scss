@@ -1,0 +1,241 @@
+.wrapper {
+  position: relative;
+  padding-block: 300px;
+}
+
+.box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 100px;
+  background-color: gray;
+  animation: move 1s linear;
+  animation-timeline: scroll();
+  z-index: 1;
+}
+
+@keyframes move {
+  from {
+    translate: 0 0;
+  }
+
+  to {
+    translate: 200px 0;
+  }
+}
+
+.box2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 100px;
+  background-color: red;
+}
+
+// ============================
+.cards {
+  display: grid;
+  gap: 40vh;
+  padding: 50vh 2rem;
+}
+
+.card {
+  width: 200px;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: gray;
+  animation: reveal-card linear both;
+  animation-timeline: view();
+}
+
+@keyframes reveal-card {
+  from {
+    opacity: 0;
+    transform: translateY(80px) scale(0.5);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+// ========================
+.features {
+  display: grid;
+  gap: 32vh;
+  padding: 40vh 2rem;
+}
+
+.feature {
+  animation: feature-reveal linear both;
+  animation-timeline: view(block 20% 20%);
+  animation-range: entry 0% cover 45%;
+}
+
+@keyframes feature-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(80px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+// ===============
+.carousel {
+  view-timeline-name: --carousel-timeline;
+  view-timeline-axis: block;
+  height: 300vh;
+  overflow: clip;
+  // scroll-snap-type: x mandatory;
+  // margin-inline: 50px;
+  // padding-inline: 50px;
+
+  &__sticky {
+    position: sticky;
+    top: 100px;
+    height: 100vh;
+    overflow: clip;
+
+    container-type: inline-size;
+  }
+
+  &__track {
+    display: flex;
+    width: max-content;
+    gap: 20px;
+    // margin-left: 160px;
+
+    animation: horizontal-scroll linear both;
+    animation-timeline: --carousel-timeline;
+    animation-range: contain 0% contain 100%;
+  }
+
+  @media (max-width: 767px) {
+    height: auto;
+    overflow: visible;
+    view-timeline-name: none;
+
+    &__sticky {
+      position: static;
+      top: 0;
+      height: auto;
+      overflow: visible;
+      container-type: normal;
+    }
+
+    &__track {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      height: auto;
+      gap: 0;
+
+      animation: none;
+      transform: none;
+    }
+
+    .slide {
+      position: sticky;
+      top: 80px;
+
+      flex: none;
+      width: 100%;
+      height: 70svh;
+      margin: 0;
+
+      transform-origin: center top;
+
+      animation: card-scale linear both;
+      animation-timeline: view(block);
+      animation-range: cover 0% cover 100%;
+
+      // Кожна наступна картка перекриває попередню.
+      &:nth-child(1) {
+        z-index: 1;
+      }
+
+      &:nth-child(2) {
+        z-index: 2;
+      }
+
+      &:nth-child(3) {
+        z-index: 3;
+      }
+
+      &:nth-child(4) {
+        z-index: 4;
+      }
+
+      &:nth-child(5) {
+        z-index: 5;
+      }
+    }
+
+    @keyframes card-scale {
+      from {
+        scale: 1;
+      }
+
+      to {
+        scale: 0.85;
+      }
+    }
+  }
+
+
+}
+
+.slide {
+  flex: 0 0 80vw;
+  height: 300px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  &--01 {
+    background-color: red;
+  }
+
+  &--02 {
+    background-color: gray;
+  }
+
+  &--03 {
+    background-color: green;
+  }
+
+  &--04 {
+    background-color: yellow;
+  }
+
+  &--05 {
+    background-color: white;
+    color: #000;
+  }
+
+  // animation: slide-emphasis linear both;
+  // animation-timeline: view(inline);
+  // animation-range: cover 20% cover 80%;
+}
+
+@keyframes horizontal-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(100cqw - 100%));
+  }
+}

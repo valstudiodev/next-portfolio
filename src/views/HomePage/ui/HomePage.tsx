@@ -34,7 +34,7 @@ export function HomePage({
       data-stacking
       className={`${homePage} ${className}`}>
 
-      {/* <HeroBackground /> */}
+      <HeroBackground />
       <LogoAnimated />
 
       <StackingWrapper>

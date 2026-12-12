@@ -1,5 +1,5 @@
-export interface PortfolioCriticalData {
-  heroTitle: string;
-  heroDescription: string;
-  projects: PortfolioProjectPreview[];
-}
+// export interface PortfolioCriticalData {
+//   heroTitle: string;
+//   heroDescription: string;
+//   projects: PortfolioProjectPreview[];
+// }

@@ -9,8 +9,8 @@ import { useState } from "react";
 import MobileMenuButton from "@/shared/ui/MobileMenuButton/ui/MobileMenuButton";
 import Logo from "../Logo/Logo";
 import DesktopNavigation from "../DesktopNavigation/DesktopNavigation";
-import MobileNavigation from "../MobileNavigation/MobileNavigation";
 import MainMenuActions from "./MainMenuActions";
+import { MobileNavigation } from "@/widgets/MobileMenu";
 
 const MOBILE_NAVIGATION_ID = 'mobile-navigation'
 
@@ -32,13 +32,9 @@ function MainMenu() {
     <div className={styles.mainMenu}>
       <Logo className={styles.mainMenu__logo} />
 
-      <DesktopNavigation
-        items={navigationItems}
-      />
-
       <MobileNavigation
-        items={navigationItems}
         id={MOBILE_NAVIGATION_ID}
+        items={navigationItems}
         isOpen={isMobileOpen}
         onClose={handleClose}
         className={styles.mainMenu__nav}

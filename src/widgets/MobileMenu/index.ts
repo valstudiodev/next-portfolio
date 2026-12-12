@@ -1,0 +1,1 @@
+export { default as MobileNavigation } from '@/widgets/MobileMenu/MobileNavigation/MobileNavigation'

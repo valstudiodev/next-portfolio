@@ -11,6 +11,7 @@ import { useState } from "react";
 import { ProjectCategory } from "../model/projects.types";
 import { projectsData } from "../model/projects.data";
 import { FolderOpen } from "lucide-react";
+import HeroBackground from "@/widgets/HeroSection/HeroBackground/HeroBackground";
 
 interface ProjectsSectionProps {
   className?: string;
@@ -47,6 +48,7 @@ function ProjectsSection({
       data-stacking-section
       data-stacking-content-sized
     >
+      <HeroBackground />
       <Container
         data-stacking-content
         className={`${styles.projectsSection__container}`}>

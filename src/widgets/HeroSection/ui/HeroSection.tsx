@@ -29,6 +29,7 @@ async function HeroSection({
       className={classes}
       data-stacking-section
     >
+      <HeroBackground />
       <Container
         data-stacking-content
         className={styles.heroSection__container}>

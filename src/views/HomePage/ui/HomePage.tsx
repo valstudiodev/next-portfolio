@@ -23,18 +23,12 @@ export function HomePage({
 
   const t = getTranslations('HomePage');
 
-  // useStackingEffect({
-  //   containerRef,
-  //   minScale: 0.9,
-  //   maxScale: 1,
-  // });
-
   return (
     <div
       data-stacking
       className={`${homePage} ${className}`}>
 
-      <HeroBackground />
+      {/* <HeroBackground /> */}
       <LogoAnimated />
 
       <StackingWrapper>

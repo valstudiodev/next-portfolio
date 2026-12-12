@@ -4,6 +4,7 @@ import { Container } from "@/shared/ui/Container";
 import { SectionHeading } from "@/shared/ui/SectionHeading";
 import ParallaxPractice from "@/widgets/ParallaxPractice/ParallaxPractice";
 import { UserRoundCheck } from "lucide-react";
+import HeroBackground from "@/widgets/HeroSection/HeroBackground/HeroBackground";
 // import DomPractice from "@/widgets/Test/DomPractice";
 
 interface AboutSectionProps {
@@ -28,6 +29,7 @@ function AboutSection({
       className={classes}
       data-stacking-section
     >
+      <HeroBackground />
       <Container
         data-stacking-content
         className={styles.aboutSection__container}>

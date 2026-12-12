@@ -42,6 +42,14 @@
     translate: 0 0;
   }
 
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: toRem(30);
+  }
+
   &__list {
     display: flex;
     flex-direction: column;
@@ -51,7 +59,7 @@
 
   &__item {
     width: 100%;
-    font-size: toRem(36);
+    @include adaptiveValue('font-size', 60, 30);
     border-bottom: toRem(1) solid var(--color-border);
     padding-bottom: toRem(8);
   }
@@ -68,8 +76,16 @@
     color: var(--color-accent-primary);
   }
 
+  &__actions {
+    display: flex;
+
+    @media (min-width: toEm(460)) {
+      display: none;
+    }
+  }
+
   @media (min-width: toEm(825.98)) {
-    display: none;
+    // display: none;
   }
 
 }

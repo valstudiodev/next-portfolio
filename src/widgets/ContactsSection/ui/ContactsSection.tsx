@@ -5,6 +5,7 @@ import styles from "./ContactsSection.module.scss";
 import { Container } from "@/shared/ui/Container";
 import { SectionHeading } from "@/shared/ui/SectionHeading";
 import { Mail } from "lucide-react";
+import HeroBackground from "@/widgets/HeroSection/HeroBackground/HeroBackground";
 
 interface ContactsSectionProps {
   className?: string;
@@ -27,7 +28,7 @@ function ContactsSection({
       className={classes}
       data-stacking-section
     >
-
+      <HeroBackground />
       <Container
         data-stacking-content
         className={styles.contactsSection__container}>

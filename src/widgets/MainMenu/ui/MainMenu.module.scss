@@ -6,7 +6,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  @include adaptiveValue('gap', 20, 10);
+  @include adaptiveValue('gap', 40, 10);
   // width: 100%;
   z-index: 100;
 
@@ -35,6 +35,7 @@
     align-items: center;
     flex-wrap: wrap;
     @include adaptiveValue('gap', 20, 10);
+    z-index: 30;
   }
 
   &__link {}
@@ -47,6 +48,8 @@
     display: flex;
     align-items: center;
     @include adaptiveValue('gap', 20, 10);
+    flex-grow: 1;
+    justify-content: flex-end;
 
     @media (max-width: toEm(825)) {
       flex-grow: 1;
@@ -63,7 +66,9 @@
     }
 
     &__nav {
-      width: 100%;
+      // width: 100%;
+      display: none;
+
     }
 
     &__list {
@@ -80,5 +85,15 @@
       // flex-grow: 1;
       // justify-content: center;
     }
+  }
+}
+
+.mainMenuActions {
+  display: flex;
+  align-items: center;
+  gap: toRem(20);
+
+  @media (max-width: toEm(459.98)) {
+    display: none;
   }
 }

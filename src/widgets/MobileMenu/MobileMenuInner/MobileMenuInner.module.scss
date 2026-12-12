@@ -1,0 +1,19 @@
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
+
+.mobileMenuInner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: toRem(20);
+
+    @media (min-width: toEm(470)) {
+      display: flex;
+    }
+  }
+}

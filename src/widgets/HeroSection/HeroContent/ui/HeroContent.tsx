@@ -2,6 +2,7 @@ import styles from "./HeroContent.module.scss";
 import { useTranslations } from "next-intl";
 import { ButtonBasic } from "@/shared/ui/ButtonBasic";
 import { ArrowDownToLine } from "lucide-react";
+import { AnimatedText } from "@/shared/animations/Animation-text-typing/ui/AnimationTextTyping";
 
 interface HeroContentProps {
   className?: string;
@@ -26,10 +27,17 @@ function HeroContent({
       <div className={styles.heroContent__inner}>
 
         <h1 className={styles.heroContent__title}>
-          {t('titlePrefix')} <span>{t('name')}</span>
+          <div className={styles.heroContent__titlewrap}>
+            {t('titlePrefix')} <span>{t('name')}</span>
+          </div>
         </h1>
 
-        <span className={styles.heroContent__label}>Creative Developer</span>
+        <span className={styles.heroContent__label}>
+          <AnimatedText
+            text="Creative Developer"
+            as='h3'
+          />
+        </span>
 
         <p className={styles.heroContent__description}>
           {t('description')}

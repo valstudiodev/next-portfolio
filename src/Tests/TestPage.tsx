@@ -1,5 +1,6 @@
 import HorizontalScroll from "./HorisontalScroll/HorizontalScroll";
 import TestStackingCards from "./TestStackingCards/TestStackingCards";
+import TextAnim from "./TextAnim/TextAnim";
 import './testPage.scss'
 
 function TestPage() {
@@ -9,11 +10,11 @@ function TestPage() {
       <h1 className={`${testPage}__title`}>Test Page</h1>
 
       <div></div>
-      <HorizontalScroll />
+      {/* <HorizontalScroll /> */}
 
       {/* <TestStackingCards /> */}
 
-
+      <TextAnim />
     </div>
   );
 }

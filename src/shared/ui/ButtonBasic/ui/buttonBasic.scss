@@ -12,6 +12,7 @@
     filter 0.3s ease;
 
   &--primary {
+    @include adaptiveValue('font-size', 16, 14);
     background: var(--color-deep-emerald-gradient);
     border: toRem(1) solid var(--color-accent-deep);
     letter-spacing: toRem(1.2);
@@ -34,6 +35,10 @@
         z-index: -1;
         border-radius: 50%;
         background: var(--color-accent-deep);
+      }
+
+      @media (max-width: toEm(470)) {
+        display: none;
       }
     }
 

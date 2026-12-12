@@ -62,11 +62,11 @@
 
     &__item {
       position: sticky;
-      top: 80px;
+      top: toRem(80);
 
       flex: none;
       width: 100%;
-      height: 70svh;
+      // height: 70svh;
       margin: 0;
 
       transform-origin: center top;
@@ -103,7 +103,7 @@
       }
 
       to {
-        scale: 0.85;
+        scale: 0.75;
       }
     }
   }
@@ -115,6 +115,6 @@
   }
 
   to {
-    transform: translateX(calc((100cqw - 100%) - 30px));
+    transform: translateX(calc((100cqw - 100%) - 40px));
   }
 }

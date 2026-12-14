@@ -1,0 +1,58 @@
+.sticky-text-section {
+  height: 100svh;
+  view-timeline-name: --text-section;
+  view-timeline-axis: block;
+
+  &__title {
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+
+  &__sticky {
+    position: sticky;
+    top: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 20px;
+    // max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+
+  &__line {
+    display: block;
+    clip-path: inset(0 100% 0 0);
+    animation: reveal-text linear both;
+    animation-timeline: --text-section;
+  }
+
+  &__line:nth-child(1) {
+    animation-range: cover 25% cover 37.5%;
+  }
+
+  &__line:nth-child(2) {
+    animation-range: cover 37.5% cover 50%;
+  }
+
+  &__line:nth-child(3) {
+    animation-range: cover 50% cover 62.5%;
+  }
+
+  &__line:nth-child(4) {
+    animation-range: cover 62.5% cover 75%;
+  }
+}
+
+@keyframes reveal-text {
+  to {
+    clip-path: inset(0 -10% 0 0);
+  }
+}

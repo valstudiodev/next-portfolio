@@ -9,7 +9,7 @@ export const AnimatedText: React.FC<AnimatedTextProps> = ({
   as: Component = 'h1',
   className = '',
   staggerDelay = 0.04,
-  duration = 0.8,
+  duration = 0.3,
   animationDelay = 100,
 }) => {
   // Типізуємо Ref як HTMLElement, оскільки тег може змінюватися

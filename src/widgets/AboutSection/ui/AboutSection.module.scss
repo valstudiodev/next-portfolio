@@ -4,13 +4,48 @@
 
 .aboutSection {
   height: 100svh;
-  // z-index: 100;
   background-color: var(--color-background);
-  padding-top: toRem(50);
+  // padding-top: toRem(50);
   border-top: toRem(2) solid var(--color-border);
   border-radius: toRem(20) toRem(20) toRem(0) toRem(0);
 
+  &__animation {
+    min-height: 500svh;
+
+    view-timeline-name: --about-timeline;
+    view-timeline-axis: block;
+  }
+
+  &__stage {
+    position: sticky;
+    top: toRem(50);
+
+    // min-height: 100svh;
+    padding: toRem(30);
+  }
+
   &__container {
     width: 100%;
+  }
+
+  &__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    @include adaptiveValue('gap', 50, 25);
+
+    @media (max-width: toEm(976)) {
+      flex-wrap: wrap;
+    }
+  }
+
+  @media (max-width: toEm(768)) {
+    height: auto;
+    min-height: 100svh;
+
+    &__animation {
+      min-height: auto;
+      view-timeline-name: none;
+    }
   }
 }

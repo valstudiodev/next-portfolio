@@ -1,10 +1,8 @@
 import { useTranslations } from "next-intl";
-import styles from "./MobileNavigation.module.scss";
 import { NavigationItem } from "@/shared/config/navigation";
 import Link from "next/link";
-import { ThemeToggle } from "@/features/theme-toggle";
-import { LanguageSwitcher } from "@/shared/ui/LanguageSwitcher";
 import MainMenuActions from "@/widgets/MainMenu/ui/MainMenuActions";
+import './mobileMenu.scss';
 
 interface MobileNavigationProps {
   items: NavigationItem[];
@@ -12,22 +10,30 @@ interface MobileNavigationProps {
   isOpen: boolean;
   className?: string;
   onClose: () => void;
+  staggerDelay?: number;
+  animationDuration?: number;
+  animationStartDelay?: number;
 }
 
-function MobileNavigation({
+function MobileMenu({
   items,
   id,
   isOpen,
   onClose,
+  staggerDelay = 100,
+  animationDuration = 500,
+  animationStartDelay = 200,
   className = ''
 }: MobileNavigationProps) {
+
+  const mobileMenu = 'mobile-menu'
 
   const t = useTranslations('Navigation')
 
   const combinedClasses = [
-    styles.mobileNavigation,
-    isOpen && styles['mobileNavigation--open'],
-    className
+    mobileMenu,
+    isOpen && `${mobileMenu}--open`,
+    className,
   ]
     .filter(Boolean)
     .join(' ')
@@ -36,27 +42,35 @@ function MobileNavigation({
     <nav
       id={id}
       aria-label="Mobile navigation"
+      aria-hidden={!isOpen}
       className={combinedClasses}
     >
-      <div className={styles.mobileNavigation__inner}>
-        <ul className={styles.mobileNavigation__list}>
+      <div className={`${mobileMenu}__inner`}>
+        <ul className={`${mobileMenu}__list`}>
           {items.map((item, index) => {
             const number = String(index + 1).padStart(2, '0');
 
             return (
               <li
-                className={styles.mobileNavigation__item}
+                className={`${mobileMenu}__item`}
                 key={item.href}
+                style={{
+                  '--item-index': index,
+                  '--stagger-delay': `${staggerDelay}ms`,
+                  '--animation-duration': `${animationDuration}ms`,
+                  '--animation-delay': `${animationStartDelay}ms`
+                } as React.CSSProperties}
               >
                 <Link
-                  className={styles.mobileNavigation__link}
+                  className={`${mobileMenu}__link`}
                   href={item.href}
                   onClick={onClose}
+                  tabIndex={isOpen ? 0 : -1}
                 >
                   <span>{t(item.labelKey)}</span>
 
                   <span
-                    className={styles.mobileNavigation__number}
+                    className={`${mobileMenu}__number`}
                     aria-hidden="true"
                   >
                     {number}
@@ -66,10 +80,10 @@ function MobileNavigation({
             );
           })}
         </ul>
-        <MainMenuActions className={styles.mobileNavigation__actions} />
+        <MainMenuActions className={`${mobileMenu}__actions`} />
       </div>
     </nav>
   );
 }
 
-export default MobileNavigation;
+export default MobileMenu;

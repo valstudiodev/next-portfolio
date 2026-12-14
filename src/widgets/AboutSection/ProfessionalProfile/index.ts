@@ -1,0 +1,1 @@
+export { default as ProfessionalProfile } from '@/widgets/AboutSection/ProfessionalProfile/ui/ProfessionalProfile'

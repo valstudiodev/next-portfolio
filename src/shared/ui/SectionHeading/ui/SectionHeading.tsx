@@ -13,6 +13,8 @@ export type TitleType =
 
 export type SectionHeadingVariant = 'centered' | 'left' | 'right'
 
+export type SectionHeadingSection = 'about' | 'projects' | 'contacts' | 'skills'
+
 interface SectionHeadingProps {
   label: string;
   title: string;
@@ -21,7 +23,8 @@ interface SectionHeadingProps {
   className?: string;
   titleType?: TitleType;
   variant?: SectionHeadingVariant;
-  labelIcon?: ReactNode
+  labelIcon?: ReactNode;
+  section?: SectionHeadingSection;
 }
 
 
@@ -33,6 +36,7 @@ function SectionHeading({
   labelIcon,
   titleType: Title = 'h2',
   className = '',
+  section,
   variant = 'centered'
 }: SectionHeadingProps) {
 
@@ -41,6 +45,7 @@ function SectionHeading({
   const combinedClasses = [
     styles.sectionHeading,
     styles[`sectionHeading--${variant}`],
+    styles[`sectionHeading--${section}`],
     className
   ].filter(Boolean).join(' ')
 

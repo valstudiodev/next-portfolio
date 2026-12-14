@@ -1,3 +1,35 @@
+.title {
+  text-transform: uppercase;
+  font-size: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+
+  &__letter {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(100%);
+    animation: letters-reveal 600ms ease forwards;
+    animation-delay: calc(var(--index) * 0.1s);
+  }
+
+  &__space {
+    width: 10px;
+  }
+}
+
+@keyframes letters-reveal {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+
+
+// =================
 .wave-text {
   display: flex;
   gap: 0.02em;
@@ -275,7 +307,7 @@
 
 .hero {
   min-height: 200vh;
-  padding-top: 40vh;
+  // padding-top: 40vh;
 }
 
 .parallax-title {
@@ -338,7 +370,7 @@
 
 .combined-title {
   display: grid;
-  gap: 0.1em;
+  // gap: 0.1em;
 }
 
 .combined-title span {
@@ -420,12 +452,12 @@
 
 .text-section {
   min-height: 160vh;
-  padding: 60vh 2rem 20vh;
+  // padding: 60vh 2rem 20vh;
 }
 
 .masked-lines {
   display: grid;
-  gap: 0.4em;
+  // gap: 0.4em;
   max-width: 700px;
   font-size: clamp(1.5rem, 4vw, 3rem);
   line-height: 1.2;
@@ -480,4 +512,24 @@
 
 .height-box {
   height: 800px;
+}
+
+
+// ============
+.text-reveal {
+  max-width: 400px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: scale(0.8);
+
+  animation: reveal linear both;
+  animation-timeline: view();
+  animation-range: entry 0% entry 100%;
+}
+
+@keyframes reveal {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }

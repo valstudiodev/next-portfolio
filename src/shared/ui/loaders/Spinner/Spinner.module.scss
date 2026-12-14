@@ -1,7 +1,9 @@
+@use '@/app/styles/themes' as *;
+
 .spinner {
   --spinner-size: 2rem;
   --spinner-border-width: 0.1875rem;
-  --spinner-color: var(--color-primary, #2563eb);
+  --spinner-color: var(--color-primary, #5eead4);
   --spinner-track-color: rgb(37 99 235 / 20%);
 
   display: inline-flex;

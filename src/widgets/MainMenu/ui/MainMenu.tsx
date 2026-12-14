@@ -8,9 +8,8 @@ import { ArrowRight } from "lucide-react";
 import { useState } from "react";
 import MobileMenuButton from "@/shared/ui/MobileMenuButton/ui/MobileMenuButton";
 import Logo from "../Logo/Logo";
-import DesktopNavigation from "../DesktopNavigation/DesktopNavigation";
 import MainMenuActions from "./MainMenuActions";
-import { MobileNavigation } from "@/widgets/MobileMenu";
+import { MobileMenu } from "@/widgets/MobileMenu";
 
 const MOBILE_NAVIGATION_ID = 'mobile-navigation'
 
@@ -32,12 +31,14 @@ function MainMenu() {
     <div className={styles.mainMenu}>
       <Logo className={styles.mainMenu__logo} />
 
-      <MobileNavigation
+      <MobileMenu
         id={MOBILE_NAVIGATION_ID}
         items={navigationItems}
         isOpen={isMobileOpen}
         onClose={handleClose}
         className={styles.mainMenu__nav}
+        staggerDelay={100}
+        animationDuration={600}
       />
 
       <div className={styles.mainMenu__wrap}>

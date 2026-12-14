@@ -1,0 +1,1 @@
+export { default as GlobalLoader } from '@/shared/ui/GlobalLoader/ui/GlobalLoader'

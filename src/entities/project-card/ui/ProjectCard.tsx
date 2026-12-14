@@ -27,15 +27,6 @@ function ProjectCard({
   })
 
   const imageRef = useRef<HTMLImageElement | null>(null);
-
-  // useParallax({
-  //   containerRef: cardRef,
-  //   targetRef: imageRef,
-  //   speed: 0.2,
-  //   axis: 'y',
-  //   isActive: isIntersecting,
-  // });
-
   const classes = [
     projectCard,
     className

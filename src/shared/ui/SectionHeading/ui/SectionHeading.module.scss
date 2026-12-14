@@ -5,7 +5,11 @@
   display: flex;
   flex-direction: column;
   gap: toRem(20);
-  padding-block: toRem(30);
+  padding-top: toRem(30);
+
+  &--about {
+    @include adaptiveValue('margin-bottom', 150, 50);
+  }
 
   &--centered {
     align-items: center;
@@ -58,7 +62,7 @@
 
     animation: reveal-right 1ms linear both;
     animation-timeline: view();
-    animation-range: entry 0% cover 45%;
+    animation-range: entry 0% cover 40%;
   }
 
   &__accent {

@@ -1,0 +1,1 @@
+export { default as AboutInfoDetails } from '@/widgets/AboutSection/AboutInfoDetails/ui/AboutInfoDetails'

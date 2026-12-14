@@ -1,1 +1,1 @@
-export { default as MobileNavigation } from '@/widgets/MobileMenu/MobileNavigation/MobileNavigation'
+export { default as MobileMenu } from '@/widgets/MobileMenu/ui/MobileMenu'

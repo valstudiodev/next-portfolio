@@ -1,9 +1,92 @@
+'use client'
+import type { CSSProperties } from 'react';
+import { createElement, useEffect } from 'react';
 import './textAnim.scss'
 
+
+interface AnimatedTextProps {
+  text: string;
+  className?: string;
+}
+
+export function AnimatedText({
+  text,
+  className
+}: AnimatedTextProps) {
+  const title = 'title'
+
+  const classes = [
+    title,
+    className
+  ]
+    .filter(Boolean)
+    .join(' ')
+
+  const textArray = Array.from(text)
+
+  return (
+    <span className={classes}>
+      {textArray.map((character, index) => {
+        const isSpace = character === ' ';
+
+        return (
+          <span
+            key={index}
+            className={`${title}__letter`}
+            style={{
+              '--index': index,
+              '--space': isSpace ? '0.5em' : '0',
+
+            } as React.CSSProperties}
+          >
+            {isSpace ? '\u00A0' : character}
+          </span>
+        )
+      })}
+    </span>
+  )
+
+}
+
+
+// function splitText() {
+//   const elements = document.querySelectorAll<HTMLElement>('[data-split-text]')
+
+//   if (!elements) return
+
+//   elements.forEach((element) => {
+//     const text = element.textContent ?? ''
+
+//     const characters = Array.from(text)
+
+//     const fragment = document.createDocumentFragment()
+
+//     characters.forEach((character, index) => {
+//       const span = document.createElement('span')
+
+//       span.textContent = character
+//       span.classList.add('title__letter')
+//       span.dataset.index = String(index)
+
+//       fragment.append(span)
+//     });
+
+//     element.textContent = ''
+//     element.append(fragment)
+//   });
+// }
+
+
 function TextAnim() {
+
+  useEffect(() => {
+
+  }, []);
+
   return (
     <div>
-      {/* <h1 className="color-wave" aria-label="Хвилястий текст">
+
+      <h1 className="color-wave" aria-label="Хвилястий текст">
         <span aria-hidden="true">Х</span>
         <span aria-hidden="true">в</span>
         <span aria-hidden="true">и</span>
@@ -13,10 +96,10 @@ function TextAnim() {
         <span aria-hidden="true">т</span>
         <span aria-hidden="true">и</span>
         <span aria-hidden="true">й</span>
-      </h1> */}
+      </h1>
+
 
       <div className='height-box'></div>
-
       {/* <section className="text-section">
         <p className="reveal-lines">
           <span>Перший рядок поступово з'являється.</span>
@@ -34,16 +117,16 @@ function TextAnim() {
         </p>
       </section> */}
 
-      <div className="text">
+      {/* <div className="text">
         <span className="line">Перший рядок</span>
         <span className="line">Другий рядок</span>
         <span className="line">Третій рядок</span>
         <span className="line">Четвертий рядок</span>
-      </div>
+      </div> */}
 
-      <div className="typewriter-container">
+      {/* <div className="typewriter-container">
         <h1 className="typewriter-text">Ми створюємо майбутнє у web.</h1>
-      </div>
+      </div> */}
 
       {/* <section className="content">
         <h2 className="scroll-title">Заголовок з'являється під час скролу</h2>
@@ -58,6 +141,7 @@ function TextAnim() {
       {/* <h2 className="scroll-color">
         Колір змінюється під час прокручування
       </h2> */}
+
 
       {/* <section className="hero">
         <h1 className="parallax-title">Паралакс-заголовок</h1>

@@ -1,6 +1,7 @@
 import HorizontalScroll from "./HorisontalScroll/HorizontalScroll";
+import StickyTextSection from "./StickyTextSection/StickyTextSection";
 import TestStackingCards from "./TestStackingCards/TestStackingCards";
-import TextAnim from "./TextAnim/TextAnim";
+import TextAnim, { AnimatedText } from "./TextAnim/TextAnim";
 import './testPage.scss'
 
 function TestPage() {
@@ -9,12 +10,17 @@ function TestPage() {
     <div className={testPage}>
       <h1 className={`${testPage}__title`}>Test Page</h1>
 
-      <div></div>
+      <TextAnim />
+
+      {/* <AnimatedText text="Creative developer" /> */}
+
       {/* <HorizontalScroll /> */}
 
       {/* <TestStackingCards /> */}
 
-      <TextAnim />
+      <StickyTextSection />
+
+
     </div>
   );
 }

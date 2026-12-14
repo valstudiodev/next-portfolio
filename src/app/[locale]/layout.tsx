@@ -15,6 +15,9 @@ import { ScrollToTop } from '../providers/ScrollToTop';
 import './globals.css';
 import '@/app/styles/globals.scss';
 import { ThemeProvider } from '@/features/theme-toggle/model/theme-context';
+import BootstrapProvider from '../providers/bootstrap-provider/ui/BootstrapProvider';
+import useBootstrap from '../providers/bootstrap-provider/lib/useBootstrap';
+import GlobalLoader from '@/shared/ui/GlobalLoader/ui/GlobalLoader';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -63,24 +66,29 @@ export default async function LocaleLayout({
       lang={locale}
       className={`${geistSans.variable} ${geistMono.variable}`}
       suppressHydrationWarning
+      data-app-state="loading"
+      data-mobile-menu="closed"
     >
       <body>
-        <ThemeProvider>
-          <Wrapper>
-            <InputModeProvider>
-              <StoreProvider>
-                <NextIntlClientProvider messages={messages}>
-                  <Header />
-                  <Page>
-                    <ScrollToTop />
-                    {children}
-                  </Page>
-                  <Footer />
-                </NextIntlClientProvider>
-              </StoreProvider>
-            </InputModeProvider>
-          </Wrapper>
-        </ThemeProvider>
+        <BootstrapProvider>
+          <GlobalLoader />
+          <ThemeProvider>
+            <Wrapper>
+              <InputModeProvider>
+                <StoreProvider>
+                  <NextIntlClientProvider messages={messages}>
+                    <Header />
+                    <Page>
+                      <ScrollToTop />
+                      {children}
+                    </Page>
+                    <Footer />
+                  </NextIntlClientProvider>
+                </StoreProvider>
+              </InputModeProvider>
+            </Wrapper>
+          </ThemeProvider>
+        </BootstrapProvider>
       </body>
     </html>
   );

@@ -4,13 +4,13 @@ import { AboutInfoDetailsData } from "../model/aboutInfoDetails.types";
 export const aboutInfoDetailsData: AboutInfoDetailsData = {
   logo: 'VT',
   heading: {
-    name: 'Valentyn Tkachенко',
-    description: 'Building modern digital experiences.',
+    name: 'heading.name',
+    description: 'heading.description',
   },
-  profession: 'Web Developer',
+  profession: 'profession',
   location: {
-    country: 'Canada',
-    city: 'Sackville',
+    country: 'location.country',
+    city: 'location.city',
   },
   strengths: [
     {

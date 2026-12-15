@@ -1,0 +1,46 @@
+@use '@/shared/styles/settings/settings' as *;
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+
+.progressTrack {
+  position: absolute;
+  top: 0;
+  left: 30px;
+  z-index: -1;
+  width: 2px;
+  height: 90%;
+  pointer-events: none;
+
+  &__line,
+  &__progress {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    border-radius: 2px;
+  }
+
+  &__line {
+    background-color: var(--color-border);
+  }
+
+  &__progress {
+    background-color: var(--color-neon-purple);
+
+    transform: scaleY(0);
+    transform-origin: top;
+
+    animation: progress linear both;
+    animation-timeline: --advantages;
+    animation-range: entry 20% exit 100%;
+  }
+
+  @media (max-width: toEm(535)) {
+    display: none;
+  }
+}
+
+@keyframes progress {
+  to {
+    transform: scaleY(1);
+  }
+}

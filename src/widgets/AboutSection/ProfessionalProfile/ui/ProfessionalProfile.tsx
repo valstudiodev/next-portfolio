@@ -35,7 +35,7 @@ function ProfessionalProfile({
         </div>
         <div className={`${professionalProfile}__body`}>
           <span className={`${professionalProfile}__declaration`}>
-            const <span> valentyn = {'{'}</span>
+            const <span> aboutMe = {'{'}</span>
           </span>
 
           <ul className={`${professionalProfile}__list`}>

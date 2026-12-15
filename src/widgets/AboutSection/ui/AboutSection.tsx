@@ -7,7 +7,9 @@ import { UserRoundCheck } from "lucide-react";
 import HeroBackground from "@/widgets/HeroSection/HeroBackground/HeroBackground";
 import { ProfessionalProfile } from "../ProfessionalProfile";
 import { AboutInfoDetails } from "../AboutInfoDetails";
-// import DomPractice from "@/widgets/Test/DomPractice";
+import { useTranslations } from "next-intl";
+import { AboutDescription } from "../AboutDescription";
+import { Advantages } from "@/widgets/Advantages";
 
 interface AboutSectionProps {
   className?: string;
@@ -16,6 +18,8 @@ interface AboutSectionProps {
 function AboutSection({
   className = ''
 }: AboutSectionProps) {
+
+  const t = useTranslations('AboutSection')
 
   const classes = [
     styles.aboutSection,
@@ -39,17 +43,22 @@ function AboutSection({
         <div className={styles.aboutSection__animation}>
           <div className={styles.aboutSection__stage}>
             <SectionHeading
-              label="who i am"
-              title="About"
-              titleLabel="me"
+              label={t('label')}
+              title={t('title')}
+              titleLabel={t('titleLabel')}
               section='about'
+              description={t('description')}
               labelIcon={<UserRoundCheck size={18} />}
             />
 
-            <div className={styles.aboutSection__content}>
+            <div className={styles.aboutSection__cards}>
               <ProfessionalProfile className={styles.aboutSection__profile} />
               <AboutInfoDetails className={styles.aboutSection__info} />
             </div>
+
+            {/* <AboutDescription /> */}
+
+            <Advantages />
 
           </div>
         </div>

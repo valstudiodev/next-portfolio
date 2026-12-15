@@ -11,6 +11,10 @@
     @include adaptiveValue('margin-bottom', 150, 50);
   }
 
+  &--contacts {
+    @include adaptiveValue('margin-bottom', 100, 40);
+  }
+
   &--centered {
     align-items: center;
   }
@@ -54,9 +58,9 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: toRem(4);
+    gap: toRem(8);
     flex-wrap: wrap;
-
+    letter-spacing: toRem(1.8);
     opacity: 0;
     transform: translateX(80px);
 
@@ -69,6 +73,15 @@
     color: transparent;
     -webkit-text-stroke: toRem(1) var(--color-accent-primary);
     text-transform: capitalize;
+    font-weight: 900;
+  }
+
+  &__description {
+    text-align: center;
+    color: var(--color-text-subtle);
+    max-width: toRem(800);
+    letter-spacing: toRem(1.6);
+    line-height: 1.5;
   }
 }
 

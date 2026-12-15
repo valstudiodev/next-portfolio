@@ -40,7 +40,6 @@ function useStackingEffect({
     let rafId = 0
 
     const update = () => {
-      console.log('---UPDATE CALLED---');
       const viewportHeight = window.innerHeight
 
       sections.forEach((section, index) => {
@@ -49,13 +48,6 @@ function useStackingEffect({
         if (!nextSection) return
 
         const nextTop = nextSection.getBoundingClientRect().top
-
-        console.log('SECTION UPDATE', {
-          index,
-          nextTop,
-          section,
-        });
-
 
         const progress = clamp(
           (viewportHeight - nextTop) / viewportHeight,
@@ -66,8 +58,6 @@ function useStackingEffect({
         const scale = maxScale - progress * (maxScale - minScale)
 
         const opacity = 1 - progress * 0.2;
-
-        // if (section.hasAttribute('data-stacking-content-sized')) return
 
         section.style.setProperty(
           '--stack-progress',
@@ -86,7 +76,6 @@ function useStackingEffect({
 
       rafId = 0
     }
-
 
     const handleScroll = () => {
       if (rafId) return

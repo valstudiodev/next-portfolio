@@ -6,7 +6,17 @@
   },
   "AboutPage": {
     "title": "About me",
-    "description": "I am a web developer focused on creating modern, accessible, and interactive digital experiences."
+    "description": "I am a web developer focused on creating modern, accessible, and interactive digital experiences.",
+    "aboutDescription": [
+      "Focused on building accessible and inclusive digital experiences.",
+      "Creating responsive interfaces that work seamlessly across all devices.",
+      "Prioritizing performance, speed, and smooth user interactions.",
+      "Putting usability and simplicity at the heart of every design.",
+      "Transforming creative ideas into clean, functional, and maintainable code.",
+      "Paying attention to details that make a meaningful difference.",
+      "Constantly exploring new technologies and improving development skills.",
+      "Striving to build digital products that are useful, intuitive, and impactful."
+    ]
   },
   "ProjectsPage": {
     "title": "Projects",
@@ -29,5 +39,105 @@
   },
   "Buttons": {
     "letsTalk": "Let's talk"
+  },
+  "ContactForm": {
+    "fields": {
+      "name": "Name *",
+      "email": "Email *",
+      "message": "Message *"
+    },
+    "placeholders": {
+      "name": "Your name",
+      "email": "Your email",
+      "message": "Write your message..."
+    },
+    "validation": {
+      "nameRequired": "Name is required",
+      "nameMin": "Name must contain at least 2 characters",
+      "nameMax": "Name must not exceed 50 characters",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email address",
+      "emailMax": "Email is too long",
+      "messageRequired": "Message is required",
+      "messageMin": "Message must contain at least 10 characters",
+      "messageMax": "Message must not exceed 1000 characters"
+    },
+    "submit": "Send message",
+    "sending": "Sending...",
+    "success": "Your message has been sent successfully!",
+    "error": "Something went wrong. Please try again."
+  },
+  "ProjectsSection": {
+    "label": "selected work",
+    "title": "my",
+    "titleLabel": "projects",
+    "description": "A selection of projects I’ve worked on, focused on clean code, performance, and real results."
+  },
+  "SkillsSection": {
+    "label": "toolkit",
+    "title": "my",
+    "titleLabel": "skills",
+    "description": "Building scalable, high-performance web products with a focus on clean code, usability, and real business impact."
+  },
+  "AboutSection": {
+    "label": "who i am",
+    "title": "About",
+    "titleLabel": "me",
+    "description": "From concept to code — I craft modern, engaging websites that tell your story and make users stay longer."
+  },
+  "ContactsSection": {
+    "label": "get in touch",
+    "title": "let's",
+    "titleLabel": "connect",
+    "description": "Have an idea or need a website? Let’s build something clean, fast, and effective."
+  },
+  "HeroSection": {
+    "animatedText": "Creative Developer"
+  },
+  "ContactsFormWrapper": {
+    "title": "Send me a message",
+    "description": "Tell me a little about what you need and I'll get back to you by email.",
+    "footerText": "Your details are only used to reply to you."
+  },
+  "AboutInfoDetails": {
+    "heading": {
+      "name": "Valentyn Tkachenko",
+      "description": "Building modern digital experiences."
+    },
+    "profession": "Web Developer",
+    "location": {
+      "country": "Canada",
+      "city": "Sackville"
+    },
+    "strengths": {
+      "aiIntegration": "AI Integration",
+      "projectManagement": "Project Management",
+      "uiUxDesign": "UI/UX Design"
+    }
+  },
+  "AdvantagesSection": {
+    "label": "Why Me",
+    "title": "What Sets ",
+    "titleLabel": "Me Apart"
+  },
+  "Advantages": {
+    "items": {
+      "1": {
+        "title": "Creative Development",
+        "description": "Building modern and engaging digital experiences."
+      },
+      "2": {
+        "title": "Responsive Design",
+        "description": "Creating interfaces that work across all devices."
+      },
+      "3": {
+        "title": "Performance",
+        "description": "Optimizing applications for speed and efficiency."
+      },
+      "4": {
+        "title": "Clean Architecture",
+        "description": "Writing scalable and maintainable code."
+      }
+    }
   }
 }

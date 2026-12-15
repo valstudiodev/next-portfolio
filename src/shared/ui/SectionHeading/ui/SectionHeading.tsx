@@ -25,6 +25,7 @@ interface SectionHeadingProps {
   variant?: SectionHeadingVariant;
   labelIcon?: ReactNode;
   section?: SectionHeadingSection;
+  description?: string;
 }
 
 
@@ -37,6 +38,7 @@ function SectionHeading({
   titleType: Title = 'h2',
   className = '',
   section,
+  description,
   variant = 'centered'
 }: SectionHeadingProps) {
 
@@ -72,8 +74,12 @@ function SectionHeading({
           </span>
         )}
       </Title>
+      {description && (
+        <p className={styles.sectionHeading__description}>
+          {description}
+        </p>
+      )}
     </div >
-
   );
 }
 

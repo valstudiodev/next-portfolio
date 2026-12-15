@@ -1,0 +1,29 @@
+@use '@/shared/styles/settings/settings' as *;
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+
+.advantages {
+
+  &__body {
+    position: relative;
+    margin: 0 auto;
+    max-width: toRem(600);
+
+    isolation: isolate;
+
+    view-timeline-name: --advantages;
+    view-timeline-axis: block;
+  }
+
+  &__heading {
+    @include adaptiveValue('margin-bottom', 100, 60);
+
+    div {
+      font-size: toRem(14);
+    }
+
+    h2 {
+      @include adaptiveValue('font-size', 40, 28);
+    }
+  }
+}

@@ -42,6 +42,11 @@
 
   &__btnPrimary {
     z-index: 30;
+
+    @media (max-width: toEm(459)) {
+      width: 100%;
+      justify-content: center;
+    }
   }
 
   &__wrap {

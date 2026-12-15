@@ -27,7 +27,9 @@ function useIntersectionObserver<T extends HTMLElement = HTMLElement>({
 
     const observer = new IntersectionObserver(
       (entries) => {
-        const entry = entries[0];
+        const entry = entries.find(
+          (entry) => entry.target === element
+        )
 
         if (!entry) return
 

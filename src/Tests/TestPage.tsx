@@ -1,3 +1,4 @@
+import AdvantagesItemsAnim from "./AdvantagesItemsAnim/AdvantagesItemsAnim";
 import HorizontalScroll from "./HorisontalScroll/HorizontalScroll";
 import StickyTextSection from "./StickyTextSection/StickyTextSection";
 import TestStackingCards from "./TestStackingCards/TestStackingCards";
@@ -10,7 +11,9 @@ function TestPage() {
     <div className={testPage}>
       <h1 className={`${testPage}__title`}>Test Page</h1>
 
-      <TextAnim />
+      {/* <TextAnim /> */}
+
+      <div className="box"></div>
 
       {/* <AnimatedText text="Creative developer" /> */}
 
@@ -18,7 +21,9 @@ function TestPage() {
 
       {/* <TestStackingCards /> */}
 
-      <StickyTextSection />
+      {/* <StickyTextSection /> */}
+
+      <AdvantagesItemsAnim />
 
 
     </div>

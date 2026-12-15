@@ -13,6 +13,7 @@ function HeroContent({
 }: HeroContentProps) {
 
   const t = useTranslations('HomePage')
+  const heroT = useTranslations('HeroSection')
   const btnT = useTranslations('Buttons')
 
   const classes = [
@@ -32,12 +33,11 @@ function HeroContent({
           </div>
         </h1>
 
-        <span className={styles.heroContent__label}>
-          <AnimatedText
-            text="Creative Developer"
-            as='h3'
-          />
-        </span>
+        <p className={styles.heroContent__label}>
+          <span className={styles['heroContent__label-wrap']}>
+            {heroT('animatedText')}
+          </span>
+        </p>
 
         <p className={styles.heroContent__description}>
           {t('description')}

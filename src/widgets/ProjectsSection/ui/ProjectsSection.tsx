@@ -12,6 +12,7 @@ import { ProjectCategory } from "../model/projects.types";
 import { projectsData } from "../model/projects.data";
 import { FolderOpen } from "lucide-react";
 import HeroBackground from "@/widgets/HeroSection/HeroBackground/HeroBackground";
+import { useTranslations } from "next-intl";
 
 interface ProjectsSectionProps {
   className?: string;
@@ -21,6 +22,7 @@ function ProjectsSection({
   className = ''
 }: ProjectsSectionProps) {
 
+  const t = useTranslations('ProjectsSection')
 
   const [activeCategory, setActiveCategory] = useState<ProjectCategory>('all');
 
@@ -53,9 +55,10 @@ function ProjectsSection({
         data-stacking-content
         className={`${styles.projectsSection__container}`}>
         <SectionHeading
-          label="selected work"
-          title="my"
-          titleLabel="projects"
+          label={t('label')}
+          title={t('title')}
+          titleLabel={t('titleLabel')}
+          description={t('description')}
           labelIcon={<FolderOpen size={18} />}
         />
 

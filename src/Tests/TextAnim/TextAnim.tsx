@@ -100,14 +100,14 @@ function TextAnim() {
 
 
       <div className='height-box'></div>
-      {/* <section className="text-section">
+      <section className="text-section">
         <p className="reveal-lines">
           <span>Перший рядок поступово з'являється.</span>
           <span>Після нього відкривається другий рядок.</span>
           <span>Потім з'являється третій рядок.</span>
           <span>І нарешті стає видимим четвертий.</span>
         </p>
-      </section> */}
+      </section>
 
       {/* <section className="text-section">
         <p className="masked-lines">

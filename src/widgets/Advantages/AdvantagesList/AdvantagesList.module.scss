@@ -1,0 +1,18 @@
+@use '@/shared/styles/settings/settings' as *;
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+
+.advantagesList {
+  display: flex;
+  flex-direction: column;
+  gap: toRem(50);
+  isolation: isolate;
+
+  view-timeline-name: --advantages;
+  view-timeline-axis: block;
+
+
+  &__item {
+    width: 100%;
+  }
+}

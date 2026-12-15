@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { aboutInfoDetailsData } from "../data/aboutinfoDetails.data";
 import styles from "./AboutInfoDetails.module.scss";
+import { useTranslations } from "next-intl";
+import { MapPin } from "lucide-react";
 
 interface AboutInfoDetailsProps {
   className?: string;
@@ -9,6 +11,8 @@ interface AboutInfoDetailsProps {
 function AboutInfoDetails({
   className = ''
 }: AboutInfoDetailsProps) {
+
+  const t = useTranslations('AboutInfoDetails')
 
   const {
     logo,
@@ -38,29 +42,36 @@ function AboutInfoDetails({
         </div>
         <div className={styles.aboutInfoDetails__heading}>
           <h4 className={styles.aboutInfoDetails__title}>
-            {heading.name}
+            {t(heading.name)}
           </h4>
           <p className={styles.aboutInfoDetails__description}>
-            {heading.description}
+            {t(heading.description)}
           </p>
         </div>
       </div>
       <div className={styles.aboutInfoDetails__body}>
-        <p
+        <span
           className={styles.aboutInfoDetails__profession}
           style={{ '--index': 1 } as React.CSSProperties}
           data-reveal-text
         >
-          {profession}
-        </p>
-        <p
+          {t(profession)}
+        </span>
+        <div
           className={styles.aboutInfoDetails__location}
           style={{ '--index': 2 } as React.CSSProperties}
           data-reveal-text
         >
-          <span>{location.city}</span>,
-          <span>{location.country}</span>
-        </p>
+          <span
+            aria-hidden='true'
+            className={styles['aboutInfoDetails__location-icon']}>
+            <MapPin size={20} />
+          </span>
+          <div className={styles['aboutInfoDetails__location-wrap']}>
+            <span>{t(location.city)}</span>,
+            <span>{t(location.country)}</span>
+          </div>
+        </div>
         <ul
           className={styles.aboutInfoDetails__strengths}
           style={{ '--index': 3 } as React.CSSProperties}
@@ -101,8 +112,8 @@ function AboutInfoDetails({
                   <Image
                     src={icon}
                     alt=""
-                    width={26}
-                    height={26}
+                    width={36}
+                    height={36}
                     className={styles.aboutInfoDetails__image}
                   />
                 ) : (

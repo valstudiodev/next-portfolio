@@ -3,7 +3,7 @@
 @use '@/shared/styles/settings/settings' as *;
 
 .logo {
-  position: fixed;
+  position: absolute;
   bottom: 13%;
   left: 10%;
   display: block;

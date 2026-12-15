@@ -1,0 +1,1 @@
+export { default as Advantages } from '@/widgets/Advantages/ui/Advantages'

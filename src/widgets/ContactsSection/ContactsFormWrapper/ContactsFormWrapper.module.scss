@@ -1,0 +1,44 @@
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
+
+.contactsFormWrapper {
+  background-color: var(--color-surface);
+  @include adaptiveValue('padding', 40, 20);
+  border-radius: toRem(20);
+  max-width: toRem(700);
+  margin: 0 auto;
+  border: toRem(1) solid var(--color-border);
+  border-top-color: var(--color-accent-deep);
+  // border-bottom-color: var(--color-accent-deep);
+  // @include adaptiveValue('margin-bottom', 100, 30);
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: toRem(20);
+    @include adaptiveValue('margin-bottom', 50, 25);
+    border-bottom: toRem(1) solid var(--color-border);
+    @include adaptiveValue('padding-bottom', 30, 15);
+  }
+
+  &__title {
+    @include adaptiveValue('font-size', 42, 24);
+    color: var(--color-accent-deep);
+    font-weight: 700;
+  }
+
+  &__description {
+    @include adaptiveValue('font-size', 16, 14);
+    color: var(--color-text-subtle);
+  }
+
+  &__footer {
+    border-top: toRem(1) solid var(--color-border);
+    margin-top: toRem(30);
+    padding-top: toRem(20);
+  }
+
+  &__text {}
+}

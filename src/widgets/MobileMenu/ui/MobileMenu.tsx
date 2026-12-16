@@ -80,7 +80,7 @@ function MobileMenu({
             );
           })}
         </ul>
-        <MainMenuActions className={`${mobileMenu}__actions`} />
+        {/* <MainMenuActions className={`${mobileMenu}__actions`} /> */}
       </div>
     </nav>
   );

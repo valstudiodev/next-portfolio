@@ -68,7 +68,7 @@ html[data-mobile-menu='open'] {
     transform: scale(var(--card-scale, 1));
     transform-origin: center top;
     opacity: var(--card-opacity, 1);
-    will-change: transform, opacity;
+    // will-change: transform, opacity;
   }
 }
 

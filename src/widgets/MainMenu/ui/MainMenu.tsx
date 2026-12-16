@@ -42,14 +42,14 @@ function MainMenu() {
       />
 
       <div className={styles.mainMenu__wrap}>
-        <ButtonBasic
+        {/* <ButtonBasic
           variant='primary'
           rightIcon={<ArrowRight size={18} />}
           size='small'
           className={styles.mainMenu__btnPrimary}
         >
           Lets talk
-        </ButtonBasic>
+        </ButtonBasic> */}
 
         <MainMenuActions className={styles.mainMenu__actions} />
       </div>

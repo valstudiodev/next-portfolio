@@ -2,7 +2,6 @@ import { Section } from "@/shared/ui/Section";
 import styles from "./AboutSection.module.scss";
 import { Container } from "@/shared/ui/Container";
 import { SectionHeading } from "@/shared/ui/SectionHeading";
-import ParallaxPractice from "@/widgets/ParallaxPractice/ParallaxPractice";
 import { UserRoundCheck } from "lucide-react";
 import HeroBackground from "@/widgets/HeroSection/HeroBackground/HeroBackground";
 import { ProfessionalProfile } from "../ProfessionalProfile";

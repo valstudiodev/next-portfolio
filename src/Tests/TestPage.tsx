@@ -2,7 +2,6 @@ import AdvantagesItemsAnim from "./AdvantagesItemsAnim/AdvantagesItemsAnim";
 import HorizontalScroll from "./HorisontalScroll/HorizontalScroll";
 import StickyTextSection from "./StickyTextSection/StickyTextSection";
 import TestStackingCards from "./TestStackingCards/TestStackingCards";
-import TextAnim, { AnimatedText } from "./TextAnim/TextAnim";
 import './testPage.scss'
 
 function TestPage() {

@@ -15,6 +15,10 @@
     @include adaptiveValue('margin-bottom', 100, 40);
   }
 
+  &--skills {
+    @include adaptiveValue('margin-bottom', 100, 30);
+  }
+
   &--centered {
     align-items: center;
   }
@@ -71,6 +75,7 @@
 
   &__accent {
     color: transparent;
+    // color: var(--color-accent-primary);
     -webkit-text-stroke: toRem(1) var(--color-accent-primary);
     text-transform: capitalize;
     font-weight: 900;

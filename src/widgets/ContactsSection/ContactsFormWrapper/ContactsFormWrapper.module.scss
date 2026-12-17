@@ -10,8 +10,6 @@
   margin: 0 auto;
   border: toRem(1) solid var(--color-border);
   border-top-color: var(--color-accent-deep);
-  // border-bottom-color: var(--color-accent-deep);
-  // @include adaptiveValue('margin-bottom', 100, 30);
 
   &__header {
     display: flex;
@@ -25,7 +23,8 @@
 
   &__title {
     @include adaptiveValue('font-size', 42, 24);
-    color: var(--color-accent-deep);
+    // color: var(--color-accent-deep);
+    color: var(--color-accent-primary);
     font-weight: 700;
   }
 

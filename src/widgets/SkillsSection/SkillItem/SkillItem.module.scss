@@ -1,0 +1,32 @@
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
+@use '@/shared/styles/mixins/grid' as *;
+
+.skillItem {
+  display: flex;
+  flex-direction: column;
+  gap: toRem(8);
+  background-color: var(--color-surface);
+  padding-block: toRem(8);
+  border-radius: toRem(8);
+  padding-inline: toRem(12);
+
+  &__info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    @include adaptiveValue('gap', 30, 15);
+  }
+
+  &__label {
+    @include adaptiveValue('font-size', 14, 12);
+    color: var(--color-text-subtle);
+  }
+
+  &__percentage {
+    color: var(--color-text-muted);
+    font-size: toRem(14);
+  }
+
+}

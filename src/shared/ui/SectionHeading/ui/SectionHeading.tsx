@@ -26,6 +26,7 @@ interface SectionHeadingProps {
   labelIcon?: ReactNode;
   section?: SectionHeadingSection;
   description?: string;
+  id?: string;
 }
 
 

@@ -13,6 +13,25 @@
   @include adaptiveValue('padding-bottom', 150, 50);
 
   &__container {
+    position: relative;
     width: 100%;
+
+    &::before {
+      content: "connected";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      translate: -50% -50%;
+      @include adaptiveValue('font-size', 300, 120);
+      color: transparent;
+      -webkit-text-stroke: toRem(1) var(--color-accent-deep);
+      text-transform: capitalize;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 1.6;
+      z-index: -5;
+      pointer-events: none;
+      opacity: 0.2;
+    }
   }
 }

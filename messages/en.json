@@ -74,9 +74,9 @@
     "description": "A selection of projects I’ve worked on, focused on clean code, performance, and real results."
   },
   "SkillsSection": {
-    "label": "toolkit",
-    "title": "my",
-    "titleLabel": "skills",
+    "label": "Technical Skills",
+    "title": "My Development",
+    "titleLabel": "Toolkit",
     "description": "Building scalable, high-performance web products with a focus on clean code, usability, and real business impact."
   },
   "AboutSection": {

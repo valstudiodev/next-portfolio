@@ -30,18 +30,15 @@
     border-radius: 50%;
     background: var(--color-deep-emerald-gradient);
     color: var(--color-text-primary);
-    box-shadow:
-      0 0 toRem(24) var(--color-neon-cyan),
-      inset 0 0 toRem(16) rgb(255 255 255 / 0.08);
     @include adaptiveValue('font-size', 18, 16);
     font-weight: 800;
     line-height: 1;
     letter-spacing: ls(8);
+    will-change: color, border-color, background-color, transform;
     transition:
       color 300ms ease,
       border-color 300ms ease,
       background-color 300ms ease,
-      box-shadow 300ms ease,
       transform 300ms ease;
   }
 
@@ -114,16 +111,12 @@
     color: var(--color-accent-deep);
   }
 
-  &__description {}
-
   @media (max-width: toEm(535)) {
-    // grid-template-columns: 1fr;
     position: relative;
     gap: toRem(16);
     display: flex;
     flex-direction: column;
     align-items: center;
-    // padding: toRem(20);
 
     .advantageItem__number {
       position: absolute;

@@ -19,19 +19,25 @@
     &::before {
       content: "connected";
       position: absolute;
-      top: 50%;
+      top: 20%;
       left: 50%;
       translate: -50% -50%;
-      @include adaptiveValue('font-size', 300, 120);
+      @include adaptiveValue('font-size', 300, 30);
       color: transparent;
       -webkit-text-stroke: toRem(1) var(--color-accent-deep);
       text-transform: capitalize;
       font-weight: 900;
       text-transform: uppercase;
-      letter-spacing: 1.6;
+      letter-spacing: 1.2;
       z-index: -5;
       pointer-events: none;
       opacity: 0.2;
+    }
+
+    @media (max-width: toEm(768)) {
+      &::before {
+        display: none;
+      }
     }
   }
 }

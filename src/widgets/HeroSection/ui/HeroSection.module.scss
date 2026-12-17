@@ -18,16 +18,22 @@
       top: 50%;
       left: 50%;
       translate: -50% 0;
-      @include adaptiveValue('font-size', 350, 120);
+      @include adaptiveValue('font-size', 350, 30);
       color: transparent;
       -webkit-text-stroke: toRem(1) var(--color-accent-deep);
       text-transform: capitalize;
       font-weight: 900;
       text-transform: uppercase;
-      letter-spacing: 50;
+      // @include adaptiveValue('letter-spacing', 50, 1.5);
       z-index: -5;
       pointer-events: none;
       opacity: 0.16;
+    }
+
+    @media (max-width: toEm(768)) {
+      &::before {
+        display: none;
+      }
     }
   }
 

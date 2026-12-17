@@ -31,7 +31,7 @@
       top: 50%;
       left: 50%;
       translate: -50% -50%;
-      @include adaptiveValue('font-size', 300, 120);
+      @include adaptiveValue('font-size', 300, 40);
       color: transparent;
       -webkit-text-stroke: toRem(1) var(--color-accent-deep);
       text-transform: capitalize;
@@ -41,6 +41,12 @@
       z-index: -5;
       pointer-events: none;
       opacity: 0.2;
+    }
+
+    @media (max-width: toEm(768)) {
+      &::before {
+        display: none;
+      }
     }
   }
 

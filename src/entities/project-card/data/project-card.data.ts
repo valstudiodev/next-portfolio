@@ -2,7 +2,7 @@ import { ProjectCardData } from "../model/project-card.type";
 
 export const projects: ProjectCardData[] = [
   {
-    id: 'project-01',
+    id: 'ecobazar',
     title: 'Ecobazar',
     description: 'Personal portfolio website with scroll-based animations.',
     image: {
@@ -10,55 +10,55 @@ export const projects: ProjectCardData[] = [
       alt: 'Developer portfolio website preview',
     },
     links: {
-      demo: 'https://example.com',
-      code: 'https://github.com/example/portfolio',
-    },
-    category: 'landing-page',
-    stacks: ['Next.js', 'TypeScript', 'SCSS'],
-  },
-  {
-    id: 'project-02',
-    title: 'Ecobazar',
-    description: 'Personal portfolio website with scroll-based animations.',
-    image: {
-      src: '/images/projects/fekra.png',
-      alt: 'Developer portfolio website preview',
-    },
-    links: {
-      demo: 'https://example.com',
-      code: 'https://github.com/example/portfolio',
+      demo: 'https://valstudiodev.github.io/multi-ecobazar/',
+      code: 'https://github.com/valstudiodev/multi-ecobazar',
     },
     category: 'multipage',
-    stacks: ['Next.js', 'TypeScript', 'SCSS'],
+    stacks: ['HTML', 'SCSS', 'Java Script',],
   },
   {
-    id: 'project-03',
-    title: 'Ecobazar',
+    id: 'createx',
+    title: 'Createx',
     description: 'Personal portfolio website with scroll-based animations.',
     image: {
-      src: '/images/projects/taste-eat.webp',
+      src: '/images/projects/createx.png',
       alt: 'Developer portfolio website preview',
     },
     links: {
-      demo: 'https://example.com',
-      code: 'https://github.com/example/portfolio',
+      demo: 'https://valstudiodev.github.io/Createx/',
+      code: 'https://github.com/valstudiodev/Createx',
     },
-    category: 'single-page',
-    stacks: ['Next.js', 'TypeScript', 'SCSS'],
+    category: 'multipage',
+    stacks: ['React', 'TypeScript', 'SCSS', 'Tailwind'],
   },
   {
-    id: 'project-04',
-    title: 'Ecobazar',
+    id: 'mini-store',
+    title: 'Mini-store',
+    description: 'Personal portfolio website with scroll-based animations.',
+    image: {
+      src: '/images/projects/mini-store.png',
+      alt: 'Developer portfolio website preview',
+    },
+    links: {
+      demo: 'https://valstudiodev.github.io/mini-store/',
+      code: 'https://github.com/valstudiodev/mini-store',
+    },
+    category: 'multipage',
+    stacks: ['React', 'TypeScript', 'SCSS'],
+  },
+  {
+    id: 'vine-rouge',
+    title: 'Vine Rouge',
     description: 'Personal portfolio website with scroll-based animations.',
     image: {
       src: '/images/projects/vineRouge.png',
       alt: 'Developer portfolio website preview',
     },
     links: {
-      demo: 'https://example.com',
-      code: 'https://github.com/example/portfolio',
+      demo: 'https://valstudiodev.github.io/vine-rouge/',
+      code: 'https://github.com/valstudiodev/vine-rouge',
     },
-    category: 'all',
-    stacks: ['Next.js', 'TypeScript', 'SCSS'],
+    category: 'landing-page',
+    stacks: ['HTML', 'SCSS', 'Java Script'],
   },
 ];

@@ -1,0 +1,1 @@
+export { default as SocialMedia } from '@/shared/ui/SocialMedia/ui/SocialMedia'

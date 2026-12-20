@@ -4,6 +4,7 @@ import { ProjectCardData } from "@/entities/project-card/model/project-card.type
 import useIntersectionObserver from "@/shared/hooks/useIntersectionObserver";
 import { useRef } from "react";
 import useParallax from "@/shared/hooks/useParallax";
+import { SquareChevronsDown, MoveRight } from "lucide-react";
 
 interface ProjectsGridProps {
   projects: ProjectCardData[];
@@ -40,7 +41,20 @@ function ProjectsGrid({
             </li>
           ))}
         </ul>
+
+
+        <div className={styles.projectsGrid__progress}>
+          <span className={styles.projectsGrid__scroll}>
+            <SquareChevronsDown size={24} />
+          </span>
+          <div className={styles['projectsGrid__progress-wrap']}>
+            <div className={styles['projectsGrid__progress-bar']}></div>
+          </div>
+        </div>
+
       </div>
+
+
     </div>
   );
 }

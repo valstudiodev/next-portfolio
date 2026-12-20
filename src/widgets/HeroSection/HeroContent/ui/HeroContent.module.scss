@@ -11,7 +11,8 @@
   &__inner {
     display: flex;
     flex-direction: column;
-    gap: toRem(40);
+    align-items: center;
+    gap: toRem(50);
   }
 
   &__label {
@@ -42,6 +43,7 @@
     justify-content: center;
     gap: toRem(20);
     flex-wrap: wrap;
+    @include adaptiveValue('margin-bottom', 30, 0);
   }
 
   &__description {
@@ -79,6 +81,13 @@
     // font-weight: 900;
   }
 
+  &__chevron {
+    color: var(--color-text-muted);
+
+    animation: jump 1.3s forwards infinite;
+    will-change: transform;
+  }
+
   &__button {
     display: flex;
     justify-content: center;
@@ -94,6 +103,16 @@
 @keyframes reveal-text {
   to {
     clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes jump {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(toRem(10));
   }
 }
 

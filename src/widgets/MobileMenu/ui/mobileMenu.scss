@@ -112,7 +112,7 @@
   &__link {
     display: flex;
     align-items: flex-end;
-    gap: toRem(40);
+    @include adaptiveValue('gap', 150, 100);
     justify-content: space-between;
     transition: color 0.3s;
 
@@ -126,8 +126,8 @@
   }
 
   &__number {
-    font-size: toRem(18);
-    color: var(--color-accent-primary);
+    font-size: toRem(14);
+    color: var(--color-text-muted);
     transition: color 0.3s;
   }
 

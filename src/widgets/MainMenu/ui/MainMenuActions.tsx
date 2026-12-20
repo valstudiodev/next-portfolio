@@ -1,5 +1,5 @@
+import { LanguageSwitcher } from "@/shared/ui/LanguageSwitcher";
 import styles from "./MainMenu.module.scss";
-import DesktopLanguageSwitcher from "../DesktopNavigation/DesktopLanguageSwitcher";
 import { ThemeToggle } from "@/features/theme-toggle";
 
 interface MainMenuActionsProps {
@@ -19,7 +19,7 @@ function MainMenuActions({
 
   return (
     <div className={classes}>
-      <DesktopLanguageSwitcher />
+      <LanguageSwitcher />
 
       <ThemeToggle />
     </div>

@@ -29,7 +29,7 @@ export function HomePage({
       className={`${homePage} ${className}`}>
 
       {/* <HeroBackground /> */}
-      <LogoAnimated />
+      {/* <LogoAnimated /> */}
 
       <StackingWrapper>
         <HeroSection className={`${homePage}__hero`} />

@@ -4,7 +4,8 @@
 @use '@/shared/styles/mixins/grid' as *;
 
 .skillsGrid {
-
   @include grid-adaptive($size: toRem(430));
   gap: toRem(30);
+
+  &__card {}
 }

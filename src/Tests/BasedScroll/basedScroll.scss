@@ -1,0 +1,64 @@
+.demo-section {
+  display: grid;
+  place-items: center;
+  border-top: 3px solid red;
+  border-bottom: 3px solid red;
+  width: 100%;
+  height: 200dvh;
+
+  &__trigger {
+    width: 100%;
+    min-height: 100vh;
+    background-color: gray;
+
+    display: grid;
+    place-items: center;
+
+    view-timeline-name: --object-timeline;
+    view-timeline-axis: block;
+  }
+
+  &__object {
+    width: 300px;
+    padding: 40px;
+
+    border-radius: 20px;
+    background-color: #202a35;
+    color: white;
+
+    animation: object-reveal linear both;
+    animation-timeline: --object-timeline;
+
+    animation-range: entry 20% exit 70%;
+  }
+}
+
+@keyframes object-reveal {
+  0% {
+    opacity: 0;
+    transform: translateY(100px) scale(0.8);
+  }
+
+  25% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  75% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-100px) scale(0.8);
+  }
+}
+
+.card {
+  width: 200px;
+  height: 200px;
+  background-color: gray;
+  text-align: center;
+  align-content: center;
+}

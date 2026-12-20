@@ -5,6 +5,7 @@ import { navigationItems } from '@/shared/config/navigation';
 import { Container } from '@/shared/ui/Container';
 
 import styles from './Footer.module.scss';
+import { SocialMedia } from '@/shared/ui/SocialMedia';
 
 export function Footer(): React.JSX.Element {
   const t = useTranslations('Navigation');
@@ -23,20 +24,7 @@ export function Footer(): React.JSX.Element {
           </p>
         </div>
 
-        <nav
-          className={styles.footer__nav}
-          aria-label={footerT('navigationLabel')}
-        >
-          <ul className={styles.footer__list}>
-            {navigationItems.map((item) => (
-              <li className={styles.footer__item} key={item.href}>
-                <a className={styles.footer__link} href={item.href}>
-                  {t(item.labelKey)}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        <SocialMedia />
       </Container>
     </footer>
   );

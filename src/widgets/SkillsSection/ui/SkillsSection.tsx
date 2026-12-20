@@ -1,3 +1,5 @@
+'use client'
+
 import { Section } from "@/shared/ui/Section";
 import styles from "./SkillsSection.module.scss";
 import { Container } from "@/shared/ui/Container";
@@ -6,6 +8,8 @@ import { Toolbox } from "lucide-react";
 import HeroBackground from "@/widgets/HeroSection/HeroBackground/HeroBackground";
 import { useTranslations } from "next-intl";
 import SkillsGrid from "../SkillsGrid/SkillsGrid";
+import useStackingEffect from "@/shared/hooks/useStackingEffect";
+import { useRef } from "react";
 
 interface SkillsSectionProps {
   className?: string;
@@ -16,6 +20,14 @@ function SkillsSection({
 }: SkillsSectionProps) {
 
   const t = useTranslations('SkillsSection')
+
+  const containerRef = useRef<HTMLElement>(null)
+
+  useStackingEffect({
+    containerRef,
+    minScale: 0.8,
+    maxScale: 1
+  })
 
   const classes = [
     styles.skillsSection,

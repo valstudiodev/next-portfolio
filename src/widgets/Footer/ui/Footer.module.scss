@@ -13,14 +13,22 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    @include adaptiveValue('gap', 30, 15);
+    @include adaptiveValue('gap', 30, 20);
     @include adaptiveValue('padding-block', 30, 20);
+
+    @media (max-width: toEm(560)) {
+      flex-direction: column;
+    }
   }
 
   &__brand {
     display: flex;
     flex-direction: column;
     gap: toRem(20);
+
+    @media (max-width: toEm(560)) {
+      align-items: center;
+    }
   }
 
   &__logo {
@@ -39,8 +47,6 @@
     color: #71717a;
     font-size: 0.875rem;
   }
-
-  &__nav {}
 
   &__list {
     display: flex;
@@ -68,22 +74,5 @@
     }
   }
 
-  @media (max-width: 40rem) {
-    &__container {
-      align-items: flex-start;
-      flex-direction: column;
-      gap: 1rem;
-      padding-block: 1.5rem;
-    }
 
-    &__nav {
-      width: 100%;
-    }
-
-    &__list {
-      flex-wrap: wrap;
-      gap: 0.75rem 1rem;
-      white-space: normal;
-    }
-  }
 }

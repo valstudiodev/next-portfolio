@@ -3,6 +3,9 @@ import { useTranslations } from "next-intl";
 import { ButtonBasic } from "@/shared/ui/ButtonBasic";
 import { ArrowDownToLine } from "lucide-react";
 import { AnimatedText } from "@/shared/animations/Animation-text-typing/ui/AnimationTextTyping";
+import { socialMediaConfig } from "@/shared/ui/SocialMedia/config/socialMedia.config";
+import { SocialMedia } from "@/shared/ui/SocialMedia";
+import { ChevronDown } from "lucide-react";
 
 interface HeroContentProps {
   className?: string;
@@ -22,6 +25,8 @@ function HeroContent({
   ]
     .filter(Boolean)
     .join(' ')
+
+  const item = socialMediaConfig[0]
 
   return (
     <div className={classes}>
@@ -57,6 +62,12 @@ function HeroContent({
             Preview CV
           </ButtonBasic>
         </div>
+
+        <SocialMedia />
+
+        <ChevronDown
+          className={styles.heroContent__chevron}
+          size={30} />
       </div>
     </div>
   );

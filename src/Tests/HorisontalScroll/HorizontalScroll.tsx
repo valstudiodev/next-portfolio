@@ -39,6 +39,10 @@ function HorizontalScroll() {
           <article className="slide slide--04">4</article>
           <article className="slide slide--05">5</article>
         </div>
+
+        <div className='carousel__progress'>
+          <div className="carousel__progress-bar"></div>
+        </div>
       </div>
     </div>
 

@@ -1,4 +1,5 @@
 import AdvantagesItemsAnim from "./AdvantagesItemsAnim/AdvantagesItemsAnim";
+import BasedScroll from "./BasedScroll/BasedScroll";
 import HorizontalScroll from "./HorisontalScroll/HorizontalScroll";
 import StickyTextSection from "./StickyTextSection/StickyTextSection";
 import TestStackingCards from "./TestStackingCards/TestStackingCards";
@@ -22,8 +23,9 @@ function TestPage() {
 
       {/* <StickyTextSection /> */}
 
-      <AdvantagesItemsAnim />
+      {/* <AdvantagesItemsAnim /> */}
 
+      {/* <BasedScroll /> */}
 
     </div>
   );

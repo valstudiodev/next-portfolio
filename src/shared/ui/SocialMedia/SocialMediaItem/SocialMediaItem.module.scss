@@ -1,0 +1,21 @@
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
+
+.socialMediaItem {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border: toRem(1) solid var(--color-border);
+  border-radius: 50%;
+  width: toRem(60);
+  height: toRem(60);
+  transition: border-color 0.3s;
+  background: var(--color-overlay);
+
+  &__icon {}
+
+  @include hover {
+    border-color: var(--color-accent-primary);
+  }
+}

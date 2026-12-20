@@ -1,4 +1,3 @@
-'use client'
 
 import styles from "./MainMenu.module.scss";
 import { navigationItems } from "@/shared/config/navigation";
@@ -14,8 +13,6 @@ import { MobileMenu } from "@/widgets/MobileMenu";
 const MOBILE_NAVIGATION_ID = 'mobile-navigation'
 
 function MainMenu() {
-
-  // const t = useTranslations('Navigation')
 
   const [isMobileOpen, setIsMobileOpen] = useState<boolean>(false);
 
@@ -42,14 +39,6 @@ function MainMenu() {
       />
 
       <div className={styles.mainMenu__wrap}>
-        {/* <ButtonBasic
-          variant='primary'
-          rightIcon={<ArrowRight size={18} />}
-          size='small'
-          className={styles.mainMenu__btnPrimary}
-        >
-          Lets talk
-        </ButtonBasic> */}
 
         <MainMenuActions className={styles.mainMenu__actions} />
       </div>

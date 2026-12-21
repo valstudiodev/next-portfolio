@@ -61,4 +61,49 @@ export const projects: ProjectCardData[] = [
     category: 'landing-page',
     stacks: ['HTML', 'SCSS', 'Java Script'],
   },
+  {
+    id: 'blossomia',
+    title: 'Blossomia',
+    description: 'Personal portfolio website with scroll-based animations.',
+    image: {
+      src: '/images/projects/blossomia.png',
+      alt: 'Developer portfolio website preview',
+    },
+    links: {
+      demo: 'https://valstudiodev.github.io/blossomia/',
+      code: 'https://github.com/valstudiodev/blossomia',
+    },
+    category: 'landing-page',
+    stacks: ['HTML', 'SCSS', 'Java Script'],
+  },
+  {
+    id: 'fekra',
+    title: 'Fekra',
+    description: 'Personal portfolio website with scroll-based animations.',
+    image: {
+      src: '/images/projects/fekra.png',
+      alt: 'Developer portfolio website preview',
+    },
+    links: {
+      demo: 'https://valstudiodev.github.io/fekra/',
+      code: 'https://github.com/valstudiodev/fekra',
+    },
+    category: 'landing-page',
+    stacks: ['HTML', 'SCSS', 'Java Script'],
+  },
+  {
+    id: 'taste-eat',
+    title: 'Taste Eat',
+    description: 'Personal portfolio website with scroll-based animations.',
+    image: {
+      src: '/images/projects/taste-eat.webp',
+      alt: 'Developer portfolio website preview',
+    },
+    links: {
+      demo: 'https://valstudiodev.github.io/projectTasteEat/',
+      code: 'https://github.com/valstudiodev/projectTasteEat',
+    },
+    category: 'landing-page',
+    stacks: ['HTML', 'SCSS', 'Java Script'],
+  },
 ];

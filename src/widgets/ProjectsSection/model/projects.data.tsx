@@ -8,18 +8,13 @@ export const projectsData: ProjectsCategoryItem[] = [
     icon: <Terminal size={18} />,
   },
   {
-    id: 'landing-page',
-    label: 'Landing Page',
-    icon: <GlobePlus size={18} />,
-  },
-  {
     id: 'multipage',
     label: 'Multipage',
     icon: <Wallpaper size={18} />,
   },
   {
-    id: 'single-page',
-    label: 'Single Page',
-    icon: <CodeXml size={18} />,
-  }
+    id: 'landing-page',
+    label: 'Landing Page',
+    icon: <GlobePlus size={18} />,
+  },
 ]

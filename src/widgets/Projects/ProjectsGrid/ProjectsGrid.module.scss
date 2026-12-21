@@ -8,7 +8,7 @@
   view-timeline-name: --projects-timeline;
   view-timeline-axis: block;
   overflow: clip;
-  height: 300vh;
+  height: 400vh;
 
   &__wrap {
     position: sticky;
@@ -151,7 +151,7 @@
   }
 
   to {
-    transform: translateX(calc((100cqw - 100%) - 50px));
+    transform: translateX(calc((100cqw - 100%) - 70px));
   }
 }
 

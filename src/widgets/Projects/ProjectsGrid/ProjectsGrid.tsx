@@ -53,8 +53,6 @@ function ProjectsGrid({
         </div>
 
       </div>
-
-
     </div>
   );
 }

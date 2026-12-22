@@ -6,6 +6,8 @@ import { getTranslations } from "next-intl/server";
 import { ButtonBasic } from "@/shared/ui/ButtonBasic";
 import HeroBackground from "../HeroBackground/HeroBackground";
 import { HeroContent } from "../HeroContent";
+import { FloatingElements } from "@/shared/ui/FloatingElements";
+import { floatingElementData } from "@/shared/ui/FloatingElements/model/floatingElements.data";
 
 interface HeroSectionProps {
   className?: string;
@@ -30,6 +32,9 @@ async function HeroSection({
       data-stacking-section
     >
       <HeroBackground />
+      <FloatingElements
+        elements={floatingElementData}
+      />
       <Container
         data-stacking-content
         className={styles.heroSection__container}>

@@ -1,0 +1,131 @@
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
+@use '@/shared/styles/mixins/grid' as *;
+
+.logo {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: toRem(2);
+  font-family: sans-serif; // Для базових пропорцій
+  height: toRem(40);
+  padding: toRem(10);
+  //  background: $bg-dark;
+  background-color: var(--color-surface-raised);
+  border-radius: toRem(8);
+  z-index: 12;
+
+  // .icon-logo__bracket-left
+  &__bracket-left {
+    &::before {
+      transform: translateY(8px) rotate(-45deg);
+      top: 0;
+    }
+
+    &::after {
+      transform: translateY(17px) rotate(45deg);
+      top: 0;
+    }
+  }
+
+  &__bracket-left,
+  &__bracket-right {
+    position: relative;
+    width: toRem(15);
+    height: toRem(25);
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      translate: 0 toRem(-2);
+      width: 100%;
+      height: toRem(3);
+      background-color: var(--color-accent-primary);
+      border-radius: toRem(2);
+    }
+  }
+
+  // .icon-logo__letter-v
+  &__letter-v {
+    position: relative;
+    width: toRem(18);
+    height: toRem(20);
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      width: toRem(3);
+      height: 100%;
+      // background-color: $brandSecondary;
+      background-color: var(--color-accent-primary);
+      top: 0;
+    }
+
+    &::before {
+      left: 4px;
+      transform: rotate(-15deg);
+    }
+
+    &::after {
+      right: toRem(4);
+      transform: rotate(15deg);
+    }
+  }
+
+  // .icon-logo__slash
+  &__slash {
+    width: toRem(3);
+    height: toRem(30);
+    background-color: var(--color-accent-secondary);
+    transform: rotate(20deg);
+    margin: 0 toRem(2);
+    translate: toRem(-2) 0;
+  }
+
+  // .icon-logo__letter-t
+  &__letter-t {
+    position: relative;
+    width: toRem(18);
+    height: toRem(20);
+
+    &::before {
+      // Горизонтальна лінія
+      content: '';
+      position: absolute;
+      top: 0;
+      width: 100%;
+      height: toRem(3);
+      // background-color: $brandSecondary;
+      background-color: var(--color-accent-primary);
+    }
+
+    &::after {
+      // Вертикальна лінія
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: toRem(3);
+      height: 100%;
+      // background-color: $brandSecondary;
+      background-color: var(--color-accent-primary);
+    }
+  }
+
+  // .icon-logo__bracket-right
+  &__bracket-right {
+    &::before {
+      transform: translateY(8px) rotate(45deg);
+      top: 0;
+    }
+
+    &::after {
+      transform: translateY(17px) rotate(-45deg);
+      top: 0;
+    }
+  }
+}

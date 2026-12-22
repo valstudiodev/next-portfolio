@@ -6,9 +6,9 @@ import { ButtonBasic } from "@/shared/ui/ButtonBasic";
 import { ArrowRight } from "lucide-react";
 import { useState } from "react";
 import MobileMenuButton from "@/shared/ui/MobileMenuButton/ui/MobileMenuButton";
-import Logo from "../Logo/Logo";
 import MainMenuActions from "./MainMenuActions";
 import { MobileMenu } from "@/widgets/MobileMenu";
+import { Logo } from "@/shared/ui/Logo";
 
 const MOBILE_NAVIGATION_ID = 'mobile-navigation'
 
@@ -26,7 +26,7 @@ function MainMenu() {
 
   return (
     <div className={styles.mainMenu}>
-      <Logo className={styles.mainMenu__logo} />
+      <Logo />
 
       <MobileMenu
         id={MOBILE_NAVIGATION_ID}

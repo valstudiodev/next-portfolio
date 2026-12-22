@@ -113,7 +113,6 @@
       // Кожна наступна картка перекриває попередню.
       &:nth-child(1) {
         z-index: 1;
-        // opacity: 0.5;
       }
 
       &:nth-child(2) {
@@ -130,6 +129,18 @@
 
       &:nth-child(5) {
         z-index: 5;
+      }
+
+      &:nth-child(6) {
+        z-index: 6;
+      }
+
+      &:nth-child(7) {
+        z-index: 7;
+      }
+
+      &:nth-child(8) {
+        z-index: 8;
       }
     }
 

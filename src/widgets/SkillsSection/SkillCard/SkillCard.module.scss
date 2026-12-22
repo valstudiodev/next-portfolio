@@ -10,8 +10,6 @@
   padding: toRem(20);
   border-radius: toRem(20);
   border: toRem(1) solid var(--color-border);
-  // box-shadow: var(--color-box-shadow-glow);
-  // box-shadow: var(--shadow);
   transition: box-shadow 0.3s ease;
 
   @include hover {

@@ -8,7 +8,7 @@
   padding-top: toRem(30);
 
   &--about {
-    @include adaptiveValue('margin-bottom', 150, 50);
+    @include adaptiveValue('margin-bottom', 100, 30);
   }
 
   &--contacts {

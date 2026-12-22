@@ -1,0 +1,138 @@
+@use '@/app/styles/themes' as *;
+@use '@/shared/styles/settings/input-mode' as *;
+@use '@/shared/styles/settings/settings' as *;
+@use '@/shared/styles/mixins/grid' as *;
+
+.floatingElement {
+  position: absolute;
+  bottom: calc(var(--size) * -1);
+  left: var(--start-x);
+
+  width: var(--size);
+  height: var(--size);
+
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 0.5;
+
+  margin-left: calc(var(--size) / -2);
+
+  &__motion {
+    width: 100%;
+    height: 100%;
+
+    display: grid;
+    place-items: center;
+
+    animation: floating var(--duration) ease-in-out var(--delay) infinite;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    &[data-animation='rotate'] {
+      animation-name: floating-rotate;
+    }
+
+    &[data-animation='scale'] {
+      animation-name: floating-scale;
+    }
+  }
+
+  &__flight {
+    width: 100%;
+    height: 100%;
+
+    animation: flight-up var(--flight-duration) linear var(--flight-delay) infinite;
+  }
+}
+
+@keyframes floating {
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(var(--move-x),
+        calc(var(--move-y) * -1),
+        0);
+  }
+}
+
+@keyframes floating-rotate {
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+
+  50% {
+    transform: translate3d(var(--move-x),
+        calc(var(--move-y) * -1),
+        0) rotate(var(--rotation));
+  }
+}
+
+@keyframes floating-scale {
+
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate3d(var(--move-x),
+        calc(var(--move-y) * -1),
+        0) scale(1.15);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .element__motion {
+    animation: none;
+  }
+}
+
+@keyframes flight-up {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0);
+  }
+
+  8% {
+    opacity: 1;
+  }
+
+  25% {
+    transform: translate3d(var(--path-x1),
+        -25svh,
+        0);
+  }
+
+  50% {
+    transform: translate3d(var(--path-x2),
+        -50svh,
+        0);
+  }
+
+  75% {
+    transform: translate3d(var(--path-x3),
+        -75svh,
+        0);
+  }
+
+  92% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--path-x4),
+        calc(-100svh - var(--size)),
+        0);
+  }
+}

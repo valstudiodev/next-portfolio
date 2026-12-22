@@ -1,0 +1,1 @@
+export { default as FloatingElements } from '@/shared/ui/FloatingElements/ui/FloatingElements'

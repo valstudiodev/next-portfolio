@@ -22,9 +22,9 @@ export const professionalProfileData: ProfessionalProfileItem[] = [
     label: 'stack',
     text: 'React, Next.js, Node.js, TypeScript'
   },
-  {
-    id: 'motto',
-    label: 'motto',
-    text: 'One line of code at a time'
-  }
+  // {
+  //   id: 'motto',
+  //   label: 'motto',
+  //   text: 'One line of code at a time'
+  // }
 ]

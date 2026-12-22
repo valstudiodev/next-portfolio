@@ -8,9 +8,10 @@
   border-top: toRem(2) solid var(--color-border);
   border-radius: toRem(20) toRem(20) toRem(0) toRem(0);
   padding-bottom: toRem(50);
+  overflow: clip;
 
   &__animation {
-    min-height: 1000svh;
+    min-height: 800svh;
 
     view-timeline-name: --about-timeline;
     view-timeline-axis: block;
@@ -18,7 +19,7 @@
 
   &__stage {
     position: sticky;
-    top: toRem(50);
+    top: toRem(100);
   }
 
   &__container {

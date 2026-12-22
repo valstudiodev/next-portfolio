@@ -23,10 +23,9 @@
   &__number {
     display: inline-grid;
     place-items: center;
-    @include adaptiveValue('width', 64, 54);
+    @include adaptiveValue('width', 64, 44);
     aspect-ratio: 1;
     flex-shrink: 0;
-    // border: toRem(1) solid var(--color-border);
     border-radius: 50%;
     background: var(--color-deep-emerald-gradient);
     color: var(--color-text-primary);
@@ -37,7 +36,6 @@
     will-change: color, border-color, background-color, transform;
     transition:
       color 300ms ease,
-      // border-color 300ms ease,
       background-color 300ms ease,
       transform 300ms ease;
   }
@@ -51,7 +49,7 @@
     padding-block: toRem(4);
     min-width: 0;
     overflow: hidden;
-    padding: toRem(30);
+    padding: toRem(16);
     width: 100%;
 
     transition:

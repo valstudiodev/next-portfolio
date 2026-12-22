@@ -11,8 +11,9 @@ import { useState } from "react";
 import { ProjectCategory } from "../model/projects.types";
 import { projectsData } from "../model/projects.data";
 import { FolderOpen } from "lucide-react";
-import HeroBackground from "@/widgets/HeroSection/HeroBackground/HeroBackground";
+import HeroBackground from "@/shared/ui/Background/ui/HeroBackground";
 import { useTranslations } from "next-intl";
+import { LogoAnimated } from "@/shared/ui/LogoAnimated";
 
 interface ProjectsSectionProps {
   className?: string;
@@ -52,6 +53,8 @@ function ProjectsSection({
       data-stacking-min-scale="1"
     >
       <HeroBackground />
+      <LogoAnimated />
+
       <Container
         data-stacking-content
         className={`${styles.projectsSection__container}`}>
@@ -68,7 +71,9 @@ function ProjectsSection({
           activeCategory={activeCategory}
         />
 
-        <ProjectsGrid projects={filteredProjects} />
+        <ProjectsGrid
+          className={styles.projectsSection__grid}
+          projects={filteredProjects} />
       </Container>
     </Section>
   );

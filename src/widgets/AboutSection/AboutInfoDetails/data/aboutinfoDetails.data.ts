@@ -27,11 +27,11 @@ export const aboutInfoDetailsData: AboutInfoDetailsData = {
     },
   ],
   stacks: [
-    { id: 'react', name: 'React', icon: '/icons/about/react.svg' },
-    { id: 'nextjs', name: 'Next.js', icon: '/icons/about/nodejs.svg' },
-    { id: 'typescript', name: 'TypeScript', icon: 'TS' },
-    { id: 'javascript', name: 'JavaScript', icon: '/icons/about/js.svg' },
-    { id: 'sass', name: 'Sass', icon: '/icons/about/sass.svg' },
-    { id: 'git', name: 'Git', icon: 'Git' },
+    { id: 'react', name: 'React', icon: '/icons/skills/React.svg' },
+    { id: 'nextjs', name: 'Next.js', icon: '/icons/skills/nextjs-light.svg' },
+    { id: 'typescript', name: 'TypeScript', icon: '/icons/skills/TypeScript.svg' },
+    { id: 'javascript', name: 'JavaScript', icon: '/icons/skills/JavaScript.svg' },
+    { id: 'sass', name: 'Sass', icon: '/icons/skills/Sass01.svg' },
+    { id: 'git', name: 'Git', icon: '/icons/skills/Git.svg' },
   ],
 }

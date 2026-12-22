@@ -3,12 +3,13 @@
 @use '@/shared/styles/settings/settings' as *;
 
 .projectsSection {
+  position: relative;
   min-height: 100svh;
   height: auto;
   background-color: var(--color-background);
   border-top: toRem(2) solid var(--color-border);
   border-radius: toRem(20) toRem(20) toRem(0) toRem(0);
-  padding-bottom: toRem(50);
+  @include adaptiveValue('padding-block', 50, 25);
   overflow: clip;
 
   &__container {
@@ -33,4 +34,6 @@
       opacity: 0.2;
     }
   }
+
+  &__grid {}
 }

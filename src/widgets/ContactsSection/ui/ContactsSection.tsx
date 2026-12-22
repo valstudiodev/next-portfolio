@@ -5,10 +5,12 @@ import styles from "./ContactsSection.module.scss";
 import { Container } from "@/shared/ui/Container";
 import { SectionHeading } from "@/shared/ui/SectionHeading";
 import { Mail } from "lucide-react";
-import HeroBackground from "@/widgets/HeroSection/HeroBackground/HeroBackground";
+import HeroBackground from "@/shared/ui/Background/ui/HeroBackground";
 import ContactForm from "@/features/contact-form/ui/ContactForm";
 import ContactsFormWrapper from "../ContactsFormWrapper/ContactsFormWrapper";
 import { useTranslations } from "next-intl";
+import { FloatingElements } from "@/shared/ui/FloatingElements";
+import { floatingElementData } from "@/shared/ui/FloatingElements/model/floatingElements.data";
 
 interface ContactsSectionProps {
   className?: string;
@@ -35,6 +37,9 @@ function ContactsSection({
       data-stacking-content-sized
     >
       <HeroBackground />
+      <FloatingElements
+        elements={floatingElementData}
+      />
       <Container
         data-stacking-content
         className={styles.contactsSection__container}>

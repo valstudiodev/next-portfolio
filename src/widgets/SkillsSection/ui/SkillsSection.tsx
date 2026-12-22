@@ -5,7 +5,7 @@ import styles from "./SkillsSection.module.scss";
 import { Container } from "@/shared/ui/Container";
 import { SectionHeading } from "@/shared/ui/SectionHeading";
 import { Toolbox } from "lucide-react";
-import HeroBackground from "@/widgets/HeroSection/HeroBackground/HeroBackground";
+import HeroBackground from "@/shared/ui/Background/ui/HeroBackground";
 import { useTranslations } from "next-intl";
 import SkillsGrid from "../SkillsGrid/SkillsGrid";
 import useStackingEffect from "@/shared/hooks/useStackingEffect";

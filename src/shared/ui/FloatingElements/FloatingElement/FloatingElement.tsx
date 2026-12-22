@@ -22,13 +22,14 @@ type FloatingElementStyles = CSSProperties & {
   '--move-x': string;
   '--move-y': string;
   '--rotation': string;
+  '--icon-color'?: string;
 };
 
 function FloatingElement({
   element
 }: FloatingElementProps) {
 
-  const { position, size, animation } = element;
+  const { size, animation } = element;
 
   const style: FloatingElementStyles = {
     '--size': `${element.size}px`,
@@ -47,7 +48,6 @@ function FloatingElement({
     '--move-y': `${animation.moveY}px`,
     '--rotation': `${animation.rotation}deg`,
   };
-
 
   return (
     <div

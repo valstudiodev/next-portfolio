@@ -1,0 +1,1 @@
+export { default as HeroBackground } from '@/shared/ui/Background/ui/HeroBackground'

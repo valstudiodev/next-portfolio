@@ -29,9 +29,9 @@
     transform: scaleY(0);
     transform-origin: top;
 
-    animation: progress linear both;
-    animation-timeline: --advantages;
-    animation-range: entry 20% exit 100%;
+    // animation: progress linear both;
+    // animation-timeline: --advantages;
+    // animation-range: entry 20% exit 100%;
   }
 
   @media (max-width: toEm(535)) {

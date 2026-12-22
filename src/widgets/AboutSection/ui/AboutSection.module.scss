@@ -7,11 +7,11 @@
   background-color: var(--color-background);
   border-top: toRem(2) solid var(--color-border);
   border-radius: toRem(20) toRem(20) toRem(0) toRem(0);
-  padding-bottom: toRem(50);
+  @include adaptiveValue('padding-bottom', 120, 50);
   overflow: clip;
 
   &__animation {
-    min-height: 800svh;
+    min-height: 300svh;
 
     view-timeline-name: --about-timeline;
     view-timeline-axis: block;

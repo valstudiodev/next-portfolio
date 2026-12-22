@@ -3,6 +3,44 @@
 @use '@/shared/styles/settings/input-mode' as *;
 
 .advantages {
+  position: sticky;
+  top: toRem(200);
+  height: 100svh;
+  background-color: var(--color-background);
+  border-top: toRem(2) solid var(--color-border);
+  border-radius: toRem(20) toRem(20) toRem(0) toRem(0);
+  padding-bottom: toRem(50);
+  overflow: clip;
+  @include adaptiveValue('padding-block', 25, 10);
+
+  &__container {
+    position: relative;
+    width: 100%;
+
+    &::before {
+      content: "solutions";
+      position: absolute;
+      top: 20%;
+      left: 50%;
+      translate: -50% -50%;
+      @include adaptiveValue('font-size', 300, 30);
+      color: transparent;
+      -webkit-text-stroke: toRem(1) var(--color-accent-deep);
+      text-transform: capitalize;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 1.2;
+      z-index: -5;
+      pointer-events: none;
+      opacity: 0.2;
+    }
+
+    @media (max-width: toEm(768)) {
+      &::before {
+        display: none;
+      }
+    }
+  }
 
   &__body {
     position: relative;
@@ -16,7 +54,6 @@
   }
 
   &__heading {
-    @include adaptiveValue('margin-bottom', 100, 60);
 
     div {
       font-size: toRem(14);

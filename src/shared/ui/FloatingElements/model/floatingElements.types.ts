@@ -10,6 +10,7 @@ export interface FloatingElementData {
   };
 
   size: number;
+  color?: string;
 
   flight: {
     startX: number;

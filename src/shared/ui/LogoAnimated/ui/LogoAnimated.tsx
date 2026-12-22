@@ -10,7 +10,7 @@ interface LogoProps {
 
 function Logo({
   className = '',
-  size = 300,
+  size = 400,
   name = 'VALENTYN TKACHENKO',
   profession = 'FRONT-END DEVELOPER',
 }: LogoProps): React.JSX.Element {

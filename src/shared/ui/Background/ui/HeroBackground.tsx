@@ -1,8 +1,7 @@
 'use client'
 
-import { useMemo, useRef } from 'react';
+import { useRef } from 'react';
 import './heroBackground.scss'
-import useParallax from '@/shared/hooks/useParallax';
 
 interface HeroBackgroundProps {
   className?: string;
@@ -19,20 +18,6 @@ function HeroBackground({
   const orbsRef = useRef<HTMLDivElement>(null);
   const centerGlowRef = useRef<HTMLDivElement>(null);
   const gridRef = useRef<HTMLDivElement>(null);
-
-  const layers = useMemo(
-    () => [
-      { ref: orbsRef, speed: 0.12 },
-      { ref: centerGlowRef, speed: 0.2 },
-      { ref: gridRef, speed: 0.08 },
-    ],
-    []
-  );
-
-  useParallax({
-    containerRef,
-    layers,
-  });
 
   return (
     <div

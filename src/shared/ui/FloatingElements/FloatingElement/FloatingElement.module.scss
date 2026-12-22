@@ -13,9 +13,8 @@
 
   transform: translate(-50%, -50%);
   pointer-events: none;
-  opacity: 0.5;
-
-  margin-left: calc(var(--size) / -2);
+  opacity: 0.6;
+  color: inherit;
 
   &__motion {
     width: 100%;
@@ -23,6 +22,8 @@
 
     display: grid;
     place-items: center;
+
+    color: var(--icon-color);
 
     animation: floating var(--duration) ease-in-out var(--delay) infinite;
 

@@ -4,15 +4,15 @@
 
 .logo {
   position: absolute;
-  top: 10%;
-  left: 10%;
+  bottom: 2%;
+  right: 10%;
   display: block;
   height: auto;
   aspect-ratio: 1;
   color: var(--color-accent-deep);
   opacity: 0.4;
   pointer-events: none;
-  z-index: 2;
+  z-index: 0;
 
   &__rotating {
     transform-origin: center;

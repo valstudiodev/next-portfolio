@@ -19,6 +19,10 @@
     @include adaptiveValue('margin-bottom', 100, 30);
   }
 
+  &--advantages {
+    @include adaptiveValue('margin-bottom', 100, 50);
+  }
+
   &--centered {
     align-items: center;
   }
@@ -31,19 +35,18 @@
     align-items: flex-end;
   }
 
-  &__label {
+  &__label-wrap {
     display: flex;
     align-items: center;
     gap: toRem(6);
     flex-shrink: 0;
     text-transform: uppercase;
-    @include adaptiveValue('font-size', 14, 12);
+    @include adaptiveValue('font-size', 12, 10);
     color: var(--color-accent-tertiary);
-    // background-color: var(--color-surface-raised);
     background: var(--color-overlay);
     padding-block: toRem(8);
-    padding-inline: toRem(10);
-    border-radius: toRem(4);
+    padding-inline: toRem(14);
+    border-radius: toRem(20);
     letter-spacing: toRem(1.6);
     border: toRem(1) solid var(--color-accent-deep);
 
@@ -54,6 +57,8 @@
     animation-timeline: view();
     animation-range: entry 0% cover 45%;
   }
+
+  &__label {}
 
   &__title {
     @include adaptiveValue('font-size', 60, 34);

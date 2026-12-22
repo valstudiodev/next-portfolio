@@ -97,7 +97,7 @@
     animation-timeline: --about-timeline;
 
     animation-range:
-      cover calc(25% + var(--index) * 12.5%) cover calc(37.5% + var(--index) * 12.5%);
+      cover calc(10% + var(--index) * 12.5%) cover calc(37.5% + var(--index) * 12.5%);
 
     @media (max-width: toEm(768)) {
       view-timeline-name: --profile-mobile;

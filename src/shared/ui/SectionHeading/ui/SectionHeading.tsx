@@ -13,7 +13,7 @@ export type TitleType =
 
 export type SectionHeadingVariant = 'centered' | 'left' | 'right'
 
-export type SectionHeadingSection = 'about' | 'projects' | 'contacts' | 'skills'
+export type SectionHeadingSection = 'about' | 'projects' | 'contacts' | 'skills' | 'advantages'
 
 interface SectionHeadingProps {
   label: string;
@@ -54,7 +54,7 @@ function SectionHeading({
 
   return (
     <div className={combinedClasses}>
-      <div className={styles.sectionHeading__label}>
+      <div className={styles['sectionHeading__label-wrap']}>
         {labelIcon && (
           <span
             aria-hidden='true'
@@ -65,7 +65,9 @@ function SectionHeading({
         {index !== undefined && (
           <span>{String(index + 1).padStart(2, '0')} - </span>
         )}
-        {label}
+        <span className={styles['sectionHeading__label']}>
+          {label}
+        </span>
       </div>
       <Title className={styles.sectionHeading__title} >
         {title}

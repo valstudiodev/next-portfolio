@@ -3,12 +3,14 @@ import styles from "./AboutSection.module.scss";
 import { Container } from "@/shared/ui/Container";
 import { SectionHeading } from "@/shared/ui/SectionHeading";
 import { UserRoundCheck } from "lucide-react";
-import HeroBackground from "@/widgets/HeroSection/HeroBackground/HeroBackground";
+import HeroBackground from "@/shared/ui/Background/ui/HeroBackground";
 import { ProfessionalProfile } from "../ProfessionalProfile";
 import { AboutInfoDetails } from "../AboutInfoDetails";
 import { useTranslations } from "next-intl";
 import { AboutDescription } from "../AboutDescription";
 import { Advantages } from "@/widgets/Advantages";
+import { FloatingElements } from "@/shared/ui/FloatingElements";
+import { floatingElementData } from "@/shared/ui/FloatingElements/model/floatingElements.data";
 
 interface AboutSectionProps {
   className?: string;
@@ -37,6 +39,7 @@ function AboutSection({
       data-stacking-min-scale="1"
     >
       <HeroBackground />
+
       <Container
         data-stacking-content
         className={styles.aboutSection__container}>
@@ -58,7 +61,6 @@ function AboutSection({
 
             {/* <AboutDescription /> */}
 
-            <Advantages />
 
           </div>
         </div>

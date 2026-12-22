@@ -4,7 +4,7 @@ import { Container } from "@/shared/ui/Container";
 import { SectionHeading } from "@/shared/ui/SectionHeading";
 import { getTranslations } from "next-intl/server";
 import { ButtonBasic } from "@/shared/ui/ButtonBasic";
-import HeroBackground from "../HeroBackground/HeroBackground";
+import HeroBackground from "../../../shared/ui/Background/ui/HeroBackground";
 import { HeroContent } from "../HeroContent";
 import { FloatingElements } from "@/shared/ui/FloatingElements";
 import { floatingElementData } from "@/shared/ui/FloatingElements/model/floatingElements.data";

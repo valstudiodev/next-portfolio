@@ -20,6 +20,5 @@ export const advantagesData: Advantage[] = [
     id: 4,
     title: 'items.4.title',
     description: 'items.4.description'
-  }
-
+  },
 ];

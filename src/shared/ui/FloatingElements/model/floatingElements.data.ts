@@ -4,7 +4,7 @@ import { FloatingElementData } from "./floatingElements.types";
 export const floatingElementData: FloatingElementData[] = [
   {
     id: 'html',
-    src: '/icons/skills/HTML5.svg',
+    src: '/icons/skills/html5.svg',
     alt: 'HTML5',
     position: { x: 45, y: 12 },
     size: 38,
@@ -82,7 +82,7 @@ export const floatingElementData: FloatingElementData[] = [
   },
   {
     id: 'react',
-    src: '/icons/skills/React.svg',
+    src: '/icons/skills/react.svg',
     alt: 'React',
     position: { x: 12, y: 20 },
     size: 48,

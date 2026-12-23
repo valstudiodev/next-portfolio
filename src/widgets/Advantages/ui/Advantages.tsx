@@ -31,8 +31,8 @@ function Advantages({
       id='advantages'
       className={classes}
       data-stacking-section
-    // data-stacking-content-sized
-    // data-stacking-min-scale="1"
+      data-stacking-content-sized
+      data-stacking-min-scale="1"
     >
       <HeroBackground />
       <Container

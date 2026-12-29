@@ -1,12 +1,16 @@
+'use client'
+
 import { SectionHeading } from "@/shared/ui/SectionHeading";
 import AdvantagesList from "../AdvantagesList/AdvantagesList";
 import { ProgressTrack } from "../ProgressTrack/ProgressTrack";
-import styles from "./Advantages.module.scss";
 import { useTranslations } from "next-intl";
 import { CodeXml } from "lucide-react";
 import { Section } from "@/shared/ui/Section";
 import { Container } from "@/shared/ui/Container";
 import { HeroBackground } from "@/shared/ui/Background";
+import useScrollAnimation from "@/shared/hooks/useScrollAnimation";
+import { useRef } from "react";
+import './advantages.scss';
 
 interface AdvantagesProps {
   className?: string;
@@ -15,21 +19,15 @@ interface AdvantagesProps {
 function Advantages({
   className = ''
 }: AdvantagesProps) {
+  const advantages = 'advantages'
 
   const t = useTranslations('AdvantagesSection')
-
-  const classes = [
-    styles.advantages,
-    className
-  ]
-    .filter(Boolean)
-    .join(' ')
 
   return (
     <Section
       aria-labelledby="advantages-title"
       id='advantages'
-      className={classes}
+      className={`${advantages} ${className}`}
       data-stacking-section
       data-stacking-content-sized
       data-stacking-min-scale="1"
@@ -37,19 +35,19 @@ function Advantages({
       <HeroBackground />
       <Container
         data-stacking-content
-        className={styles.advantages__container}>
+        className={`${advantages}__container`}>
 
         <SectionHeading
           label={t('label')}
           title={t('title')}
           titleLabel={t('titleLabel')}
           labelIcon={<CodeXml size={18} />}
-          className={styles.advantages__heading}
+          className={`${advantages}__heading`}
           section='advantages'
         />
 
-        <div className={styles.advantages__body}>
-          <ProgressTrack />
+        <div className={`${`${advantages}__body`} `}>
+          {/* <ProgressTrack /> */}
 
           <AdvantagesList />
         </div>

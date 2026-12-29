@@ -14,7 +14,24 @@ export const projects: ProjectCardData[] = [
       code: 'https://github.com/valstudiodev/multi-ecobazar',
     },
     category: 'multipage',
-    stacks: ['HTML', 'SCSS', 'Java Script',],
+    stacks: [
+      {
+        name: 'HTML',
+        icon: '/icons/skills/html5.svg'
+      },
+      {
+        name: 'CSS',
+        icon: '/icons/skills/css.svg',
+      },
+      {
+        name: 'SCSS',
+        icon: '/icons/skills/Sass01.svg',
+      },
+      {
+        name: 'JavaScript',
+        icon: '/icons/skills/javascript.svg',
+      },
+    ],
   },
   {
     id: 'createx',
@@ -29,7 +46,24 @@ export const projects: ProjectCardData[] = [
       code: 'https://github.com/valstudiodev/Createx',
     },
     category: 'multipage',
-    stacks: ['React', 'TypeScript', 'SCSS', 'Tailwind'],
+    stacks: [
+      {
+        name: 'React',
+        icon: '/icons/skills/react.svg',
+      },
+      {
+        name: 'TypeScript',
+        icon: '/icons/skills/TypeScript.svg',
+      },
+      {
+        name: 'HTML',
+        icon: '/icons/skills/html5.svg'
+      },
+      {
+        name: 'SCSS',
+        icon: '/icons/skills/Sass01.svg',
+      },
+    ],
   },
   {
     id: 'mini-store',
@@ -44,12 +78,29 @@ export const projects: ProjectCardData[] = [
       code: 'https://github.com/valstudiodev/mini-store',
     },
     category: 'multipage',
-    stacks: ['React', 'TypeScript', 'SCSS'],
+    stacks: [
+      {
+        name: 'React',
+        icon: '/icons/skills/react.svg',
+      },
+      {
+        name: 'TypeScript',
+        icon: '/icons/skills/TypeScript.svg',
+      },
+      {
+        name: 'HTML',
+        icon: '/icons/skills/html5.svg'
+      },
+      {
+        name: 'SCSS',
+        icon: '/icons/skills/Sass01.svg',
+      },
+    ],
   },
   {
     id: 'vine-rouge',
     title: 'Vine Rouge',
-    description: 'Personal portfolio website with scroll-based animations.',
+    description: 'vineRouge.description',
     image: {
       src: '/images/projects/vineRouge.png',
       alt: 'Developer portfolio website preview',
@@ -59,12 +110,29 @@ export const projects: ProjectCardData[] = [
       code: 'https://github.com/valstudiodev/vine-rouge',
     },
     category: 'landing-page',
-    stacks: ['HTML', 'SCSS', 'Java Script'],
+    stacks: [
+      {
+        name: 'JavaScript',
+        icon: '/icons/skills/javascript.svg',
+      },
+      {
+        name: 'HTML',
+        icon: '/icons/skills/html5.svg'
+      },
+      {
+        name: 'CSS',
+        icon: '/icons/skills/css.svg',
+      },
+      {
+        name: 'SCSS',
+        icon: '/icons/skills/Sass01.svg',
+      },
+    ],
   },
   {
     id: 'blossomia',
     title: 'Blossomia',
-    description: 'Personal portfolio website with scroll-based animations.',
+    description: 'blossomia.description',
     image: {
       src: '/images/projects/blossomia.png',
       alt: 'Developer portfolio website preview',
@@ -74,12 +142,29 @@ export const projects: ProjectCardData[] = [
       code: 'https://github.com/valstudiodev/blossomia',
     },
     category: 'landing-page',
-    stacks: ['HTML', 'SCSS', 'Java Script'],
+    stacks: [
+      {
+        name: 'JavaScript',
+        icon: '/icons/skills/javascript.svg',
+      },
+      {
+        name: 'HTML',
+        icon: '/icons/skills/html5.svg'
+      },
+      {
+        name: 'CSS',
+        icon: '/icons/skills/css.svg',
+      },
+      {
+        name: 'SCSS',
+        icon: '/icons/skills/Sass01.svg',
+      },
+    ],
   },
   {
     id: 'fekra',
     title: 'Fekra',
-    description: 'Personal portfolio website with scroll-based animations.',
+    description: 'fekra.description',
     image: {
       src: '/images/projects/fekra.png',
       alt: 'Developer portfolio website preview',
@@ -89,12 +174,29 @@ export const projects: ProjectCardData[] = [
       code: 'https://github.com/valstudiodev/fekra',
     },
     category: 'landing-page',
-    stacks: ['HTML', 'SCSS', 'Java Script'],
+    stacks: [
+      {
+        name: 'JavaScript',
+        icon: '/icons/skills/javascript.svg',
+      },
+      {
+        name: 'HTML',
+        icon: '/icons/skills/html5.svg'
+      },
+      {
+        name: 'CSS',
+        icon: '/icons/skills/css.svg',
+      },
+      {
+        name: 'SCSS',
+        icon: '/icons/skills/Sass01.svg',
+      },
+    ],
   },
   {
     id: 'taste-eat',
     title: 'Taste Eat',
-    description: 'Personal portfolio website with scroll-based animations.',
+    description: 'tasteEat.description',
     image: {
       src: '/images/projects/taste-eat.webp',
       alt: 'Developer portfolio website preview',
@@ -104,6 +206,23 @@ export const projects: ProjectCardData[] = [
       code: 'https://github.com/valstudiodev/projectTasteEat',
     },
     category: 'landing-page',
-    stacks: ['HTML', 'SCSS', 'Java Script'],
+    stacks: [
+      {
+        name: 'JavaScript',
+        icon: '/icons/skills/javascript.svg',
+      },
+      {
+        name: 'HTML',
+        icon: '/icons/skills/html5.svg'
+      },
+      {
+        name: 'CSS',
+        icon: '/icons/skills/css.svg',
+      },
+      {
+        name: 'SCSS',
+        icon: '/icons/skills/Sass01.svg',
+      },
+    ],
   },
 ];

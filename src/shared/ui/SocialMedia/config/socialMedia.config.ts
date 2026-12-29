@@ -10,7 +10,7 @@ export const socialMediaConfig: SocialMediaItemParams[] = [
   {
     id: 'github',
     label: 'GitHub',
-    url: 'https://github.com/username',
+    url: 'https://github.com/valstudiodev',
     icon: '/icons/social/gitHub-02.svg'
   },
   {

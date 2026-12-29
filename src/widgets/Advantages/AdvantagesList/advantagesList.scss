@@ -2,17 +2,22 @@
 @use '@/app/styles/themes' as *;
 @use '@/shared/styles/settings/input-mode' as *;
 
-.advantagesList {
+.advantages-list {
   display: flex;
   flex-direction: column;
   gap: toRem(50);
   isolation: isolate;
 
-  // view-timeline-name: --advantages;
-  // view-timeline-axis: block;
-
-
   &__item {
     width: 100%;
+    opacity: 0;
+    translate: toRem(0) toRem(20);
+    transition: opacity 0.6s ease, translate 0.6s ease;
+    transition-delay: calc(var(--index, 0) * 200ms);
+
+    .visible & {
+      opacity: 1;
+      translate: 0 0;
+    }
   }
 }

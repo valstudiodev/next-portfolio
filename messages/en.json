@@ -149,6 +149,18 @@
     },
     "miniStore": {
       "description": "A responsive e-commerce platform for electronic devices, including smartphones, tablets, and smartwatches. Uses Redux Toolkit Query for efficient data fetching and state management."
+    },
+    "vineRouge": {
+      "description": "A modern wine brand landing page featuring a responsive layout, elegant visual design, and engaging animations."
+    },
+    "blossomia": {
+      "description": "A stylish flower shop landing page showcasing floral collections through a responsive design and smooth animations."
+    },
+    "fekra": {
+      "description": "A modern lifestyle brand landing page showcasing handcrafted accessories and leather goods. Features a responsive layout and engaging animations."
+    },
+    "tasteEat": {
+      "description": "A modern restaurant landing page featuring an elegant design, responsive layouts, and smooth animations to create an inviting dining experience."
     }
   }
 }

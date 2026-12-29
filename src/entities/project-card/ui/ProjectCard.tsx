@@ -3,8 +3,8 @@ import { ProjectCardData } from "../model/project-card.type";
 import './projectCard.scss';
 import useIntersectionObserver from "@/shared/hooks/useIntersectionObserver";
 import { useRef } from "react";
-import useParallax from "@/shared/hooks/useParallax";
 import { useTranslations } from "next-intl";
+import { Link, LayersArrowDown } from "lucide-react";
 
 interface ProjectCardProps {
   project: ProjectCardData;
@@ -82,20 +82,31 @@ function ProjectCard({
             <h3 className={`${projectCard}__title`}>
               {project.title}
             </h3>
-            <p className={`${projectCard}__description`}>
-              {t(project.description)}
-            </p>
+            <div className={`${projectCard}__description`}>
+              <p>
+                {t(project.description)}
+              </p>
+            </div>
           </div>
           <div className={`${projectCard}__footer`}>
             <ul
               aria-label="Technologies used"
               className={`${projectCard}__stacks`}>
-              {project.stacks.map((stack) => (
+              {project.stacks.map(({ name, icon }) => (
                 <li
                   className={`${projectCard}__stack`}
-                  key={stack}
+                  key={name}
                 >
-                  {stack}
+                  {icon && (
+                    <Image
+                      src={icon}
+                      alt=""
+                      width={25}
+                      height={25}
+                      aria-hidden="true"
+                    />
+                  )}
+                  {/* <span>{name}</span> */}
                 </li>
               ))}
             </ul>
@@ -106,17 +117,17 @@ function ProjectCard({
                 rel="noreferrer"
                 className={`${projectCard}__link ${projectCard}__link--demo`}
               >
-                Demo
+                <LayersArrowDown size={20} />
               </a>
 
-              {/* <a
+              <a
                 target="_blank"
                 href={project.links.code}
                 rel="noreferrer"
                 className={`${projectCard}__link ${projectCard}__link--code`}
               >
-                Live
-              </a> */}
+                <Link size={20} />
+              </a>
             </div>
           </div>
         </div>

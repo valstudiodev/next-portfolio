@@ -1,11 +1,10 @@
 'use client'
 
+import { useRef } from "react";
 import AdvantageItem from "../AdvantagesItem/AdvantageItem";
-import { useActiveAdvantage } from "../lib/useActiveAdvantage";
 import { advantagesData } from "../model/advantages.data";
-import { ProgressTrack } from "../ProgressTrack/ProgressTrack";
-import styles from "./AdvantagesList.module.scss";
-
+import './advantagesList.scss';
+import useScrollAnimation from "@/shared/hooks/useScrollAnimation";
 interface AdvantagesListProps {
   className?: string;
 }
@@ -13,31 +12,27 @@ interface AdvantagesListProps {
 function AdvantagesList({
   className = ''
 }: AdvantagesListProps) {
+  const advantagesList = 'advantages-list'
 
-  const { activeId, listRef, visibleIds } = useActiveAdvantage();
+  const elementRef = useRef<HTMLUListElement>(null)
 
-
-  const classes = [
-    styles.advantagesList,
-    className
-  ]
-    .filter(Boolean)
-    .join(' ')
+  const isVisible = useScrollAnimation({
+    ref: elementRef,
+    threshold: 0.2,
+    rootMargin: '0px 0px 0px 0px'
+  })
 
   return (
     <ul
-      ref={listRef}
-      className={classes}>
-      {advantagesData.map((item) => (
+      ref={elementRef}
+      className={`${advantagesList} ${className} ${isVisible ? 'visible' : ''}`}>
+      {advantagesData.map((item, index) => (
         <li
           key={item.id}
-          className={styles.advantagesList__item}
+          className={`${advantagesList}__item`}
+          style={{ '--index': index } as React.CSSProperties}
         >
-          <AdvantageItem
-            isVisible={visibleIds.has(item.id)}
-            isActive={activeId === item.id}
-            item={item}
-          />
+          <AdvantageItem item={item} />
         </li>
       ))}
     </ul>

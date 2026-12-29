@@ -8,6 +8,7 @@
   border: toRem(1) solid var(--color-border);
   overflow: hidden;
   transition: border-color 0.3s;
+  min-height: 100%;
 
   &__inner {}
 
@@ -118,6 +119,7 @@
     align-items: flex-start;
     gap: toRem(20);
     @include adaptiveValue('padding', 10, 5);
+    justify-content: space-between;
   }
 
   &__content {
@@ -128,17 +130,22 @@
     width: 100%;
     border-bottom: toRem(1) solid var(--color-border);
     padding-bottom: toRem(10);
-    text-align: left
+    text-align: left;
+    flex-grow: 1;
+    // min-height: 100%;
   }
 
   &__title {
     @include adaptiveValue('font-size', 28, 22);
-    transition: color 0.3s
+    transition: color 0.3s;
   }
 
   &__description {
     @include adaptiveValue('font-size', 16, 14);
     color: var(--color-text-muted);
+    max-width: toRem(550);
+    flex-grow: 1;
+    min-height: 100%;
   }
 
   &__footer {

@@ -4,7 +4,7 @@ export const projects: ProjectCardData[] = [
   {
     id: 'ecobazar',
     title: 'Ecobazar',
-    description: 'Personal portfolio website with scroll-based animations.',
+    description: 'ecobazar.description',
     image: {
       src: '/images/projects/ecobazar.png',
       alt: 'Developer portfolio website preview',
@@ -19,7 +19,7 @@ export const projects: ProjectCardData[] = [
   {
     id: 'createx',
     title: 'Createx',
-    description: 'Personal portfolio website with scroll-based animations.',
+    description: 'createx.description',
     image: {
       src: '/images/projects/createx.png',
       alt: 'Developer portfolio website preview',
@@ -34,7 +34,7 @@ export const projects: ProjectCardData[] = [
   {
     id: 'mini-store',
     title: 'Mini-store',
-    description: 'Personal portfolio website with scroll-based animations.',
+    description: 'miniStore.description',
     image: {
       src: '/images/projects/mini-store.png',
       alt: 'Developer portfolio website preview',

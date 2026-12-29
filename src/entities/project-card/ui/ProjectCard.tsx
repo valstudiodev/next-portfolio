@@ -4,6 +4,7 @@ import './projectCard.scss';
 import useIntersectionObserver from "@/shared/hooks/useIntersectionObserver";
 import { useRef } from "react";
 import useParallax from "@/shared/hooks/useParallax";
+import { useTranslations } from "next-intl";
 
 interface ProjectCardProps {
   project: ProjectCardData;
@@ -16,6 +17,8 @@ function ProjectCard({
 }: ProjectCardProps) {
 
   const projectCard = 'project-card'
+
+  const t = useTranslations('Projects')
 
   const {
     ref: cardRef,
@@ -80,7 +83,7 @@ function ProjectCard({
               {project.title}
             </h3>
             <p className={`${projectCard}__description`}>
-              {project.description}
+              {t(project.description)}
             </p>
           </div>
           <div className={`${projectCard}__footer`}>

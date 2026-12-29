@@ -1,6 +1,6 @@
 export type ProfessionalProfileType =
   | 'role'
-  | 'based'
+  | 'locate'
   | 'strengths'
   | 'stack'
   | 'motto'

@@ -5,22 +5,22 @@ export const professionalProfileData: ProfessionalProfileItem[] = [
   {
     id: 'role',
     label: 'role',
-    text: 'Software Engineer & Web Developer'
+    text: 'Front-End Developer'
   },
   {
-    id: 'based',
-    label: 'based',
+    id: 'locate',
+    label: 'locate',
     text: 'Sackville,Canada'
   },
   {
     id: 'strengths',
     label: 'strengths',
-    text: 'AI, UI/UX, Project Management'
+    text: 'Creative Development, UI/UX, Problem solving, Perfofmance'
   },
   {
     id: 'stack',
     label: 'stack',
-    text: 'React, Next.js, Node.js, TypeScript'
+    text: 'React, Next.js, TypeScript, JavaScript, SCSS, Firebase'
   },
   // {
   //   id: 'motto',

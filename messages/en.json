@@ -139,5 +139,16 @@
         "description": "Writing scalable and maintainable code."
       }
     }
+  },
+  "Projects": {
+    "ecobazar": {
+      "description": "A modern grocery e-commerce website featuring a responsive layout and distinctive design solutions to create an engaging shopping experience."
+    },
+    "createx": {
+      "description": "A modern online learning platform offering courses across multiple fields. Features responsive layouts and scroll-triggered animations powered by Intersection Observer."
+    },
+    "miniStore": {
+      "description": "A responsive e-commerce platform for electronic devices, including smartphones, tablets, and smartwatches. Uses Redux Toolkit Query for efficient data fetching and state management."
+    }
   }
 }

@@ -27,7 +27,7 @@ export const aboutInfoDetailsData: AboutInfoDetailsData = {
     },
   ],
   stacks: [
-    { id: 'react', name: 'React', icon: '/icons/skills/React.svg' },
+    { id: 'react', name: 'React', icon: '/icons/skills/react.svg' },
     { id: 'nextjs', name: 'Next.js', icon: '/icons/skills/nextjs-light.svg' },
     { id: 'typescript', name: 'TypeScript', icon: '/icons/skills/TypeScript.svg' },
     { id: 'javascript', name: 'JavaScript', icon: '/icons/skills/JavaScript.svg' },

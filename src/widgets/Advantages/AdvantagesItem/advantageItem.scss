@@ -13,6 +13,7 @@
     transform 0.6s ease;
 
   &__number {
+    position: relative;
     display: inline-grid;
     place-items: center;
     @include adaptiveValue('width', 64, 44);
@@ -42,12 +43,6 @@
       left: 50%;
       translate: -50% 0;
       z-index: -2;
-    }
-
-    &:last-child {
-      &::after {
-        height: 0;
-      }
     }
   }
 

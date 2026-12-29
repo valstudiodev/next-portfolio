@@ -19,5 +19,11 @@
       opacity: 1;
       translate: 0 0;
     }
+
+    &:last-child {
+      .advantage-item__number::after {
+        display: none;
+      }
+    }
   }
 }

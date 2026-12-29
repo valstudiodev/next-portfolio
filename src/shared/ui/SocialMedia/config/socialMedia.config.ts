@@ -4,7 +4,7 @@ export const socialMediaConfig: SocialMediaItemParams[] = [
   {
     id: 'linkedin',
     label: 'LinkedIn',
-    url: 'https://www.linkedin.com/in/username',
+    url: 'https://www.linkedin.com/in/valentyn-tkachenko',
     icon: '/icons/social/linkedin.svg'
   },
   {
@@ -16,7 +16,7 @@ export const socialMediaConfig: SocialMediaItemParams[] = [
   {
     id: 'gmail',
     label: 'Email',
-    url: 'mailto:your-email@gmail.com',
+    url: 'mailto:valstudiodev25@gmail.com',
     icon: '/icons/social/mail.svg'
   }
 ];

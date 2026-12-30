@@ -113,7 +113,7 @@ export const projects: ProjectCardData[] = [
     stacks: [
       {
         name: 'JavaScript',
-        icon: '/icons/skills/javascript.svg',
+        icon: '/icons/skills/JavaScript.svg',
       },
       {
         name: 'HTML',
@@ -145,7 +145,7 @@ export const projects: ProjectCardData[] = [
     stacks: [
       {
         name: 'JavaScript',
-        icon: '/icons/skills/javascript.svg',
+        icon: '/icons/skills/JavaScript.svg',
       },
       {
         name: 'HTML',
@@ -177,7 +177,7 @@ export const projects: ProjectCardData[] = [
     stacks: [
       {
         name: 'JavaScript',
-        icon: '/icons/skills/javascript.svg',
+        icon: '/icons/skills/JavaScript.svg',
       },
       {
         name: 'HTML',
@@ -209,7 +209,7 @@ export const projects: ProjectCardData[] = [
     stacks: [
       {
         name: 'JavaScript',
-        icon: '/icons/skills/javascript.svg',
+        icon: '/icons/skills/JavaScript.svg',
       },
       {
         name: 'HTML',

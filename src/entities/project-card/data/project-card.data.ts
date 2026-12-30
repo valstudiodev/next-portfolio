@@ -16,6 +16,10 @@ export const projects: ProjectCardData[] = [
     category: 'multipage',
     stacks: [
       {
+        name: 'JavaScript',
+        icon: '/icons/skills/JavaScript.svg',
+      },
+      {
         name: 'HTML',
         icon: '/icons/skills/html5.svg'
       },
@@ -26,10 +30,6 @@ export const projects: ProjectCardData[] = [
       {
         name: 'SCSS',
         icon: '/icons/skills/Sass01.svg',
-      },
-      {
-        name: 'JavaScript',
-        icon: '/icons/skills/javascript.svg',
       },
     ],
   },
